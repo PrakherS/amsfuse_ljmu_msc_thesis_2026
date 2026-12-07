@@ -1,0 +1,27 @@
+{
+ "model": "distilbert-base-uncased",
+ "frozen": true,
+ "pooling": "mean over tokens",
+ "max_length": 64,
+ "n_templates": 135,
+ "dim": 768,
+ "dtype": "float16",
+ "device": "cpu",
+ "seconds": 15.0,
+ "placeholder_words": {
+  "<\\*>": " value ",
+  "<NUM>": " number ",
+  "<ID>": " id ",
+  "<IP>": " address ",
+  "<UUID>": " id ",
+  "<HEX>": " id ",
+  "<[A-Z]+>": " value "
+ },
+ "examples": {
+  "Config getConfigStream: Unable to load config <*> Looking for the same file name with extension <*>": "Config getConfigStream: Unable to load config value Looking for the same file name with extension value",
+  "Config getConfigStream: Unable to load config from externalized folder for <*> in /config": "Config getConfigStream: Unable to load config from externalized folder for value in /config",
+  "Config getConfigStream: Trying to load config from classpath directory for file <*>": "Config getConfigStream: Trying to load config from classpath directory for file value",
+  "Unable to load config 'values' with extension yml, yaml and json from external config, application config and module config. Please ignore this message if you are sure that your application is not using this config file.": "Unable to load config 'values' with extension yml, yaml and json from external config, application config and module config. Please ignore this message if you are sure that your application is not using this config file.",
+  "Config <*> Trying to load <*> with extension yaml, yml or json by using default loading method.": "Config value Trying to load value with extension yaml, yml or json by using default loading method."
+ }
+}

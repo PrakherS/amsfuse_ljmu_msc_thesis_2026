@@ -1,0 +1,12 @@
+[17:27:41] ob: finalising 90 cases
+[17:27:57] ob: Drain on 127 unique masked log messages
+[17:28:03] ob: 90 templates
+[17:28:10] ob: 12 services, 76 metric columns kept, 8 constant dropped, windows(30s)={'windows': 9985, 'label_1': 6385, 'transition': 180}
+[17:28:10] ss: finalising 90 cases
+[17:28:34] ss: Drain on 749,160 unique masked log messages
+[17:29:56] ss: 412 templates
+[17:29:57] ss: 15 services, 83 metric columns kept, 1 constant dropped, windows(30s)={'windows': 10080, 'label_1': 6480, 'transition': 180}
+[17:29:57] tt: finalising 90 cases
+[17:33:28] tt: Drain on 8,533 unique masked log messages
+[17:33:59] tt: 1,942 templates
+[17:34:09] tt: 68 services, 359 metric columns kept, 22 constant dropped, windows(30s)={'windows': 10080, 'label_1': 6480, 'transition': 180}

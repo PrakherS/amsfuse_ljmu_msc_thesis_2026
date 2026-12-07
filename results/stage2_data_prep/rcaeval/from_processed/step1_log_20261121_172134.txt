@@ -1,0 +1,29 @@
+[16:18:54] prep_rcaeval 2.0.1: 270 case folders found under /content/data/rcaeval
+[16:19:44]   10/270 cases (51s) done=10 skipped=0 failed=0
+[16:20:36]   20/270 cases (102s) done=20 skipped=0 failed=0
+[16:21:24]   30/270 cases (151s) done=30 skipped=0 failed=0
+[16:22:17]   40/270 cases (203s) done=40 skipped=0 failed=0
+[16:23:10]   50/270 cases (256s) done=50 skipped=0 failed=0
+[16:24:01]   60/270 cases (307s) done=60 skipped=0 failed=0
+[16:24:46]   70/270 cases (352s) done=70 skipped=0 failed=0
+[16:25:39]   80/270 cases (405s) done=80 skipped=0 failed=0
+[16:26:28]   90/270 cases (454s) done=90 skipped=0 failed=0
+[16:27:12]   100/270 cases (498s) done=100 skipped=0 failed=0
+[16:27:53]   110/270 cases (539s) done=110 skipped=0 failed=0
+[16:28:30]   120/270 cases (576s) done=120 skipped=0 failed=0
+[16:29:14]   130/270 cases (620s) done=130 skipped=0 failed=0
+[16:29:54]   140/270 cases (660s) done=140 skipped=0 failed=0
+[16:30:38]   150/270 cases (704s) done=150 skipped=0 failed=0
+[16:31:22]   160/270 cases (748s) done=160 skipped=0 failed=0
+[16:32:04]   170/270 cases (790s) done=170 skipped=0 failed=0
+[16:32:41]   180/270 cases (827s) done=180 skipped=0 failed=0
+[16:37:53]   190/270 cases (1140s) done=190 skipped=0 failed=0
+[16:44:17]   200/270 cases (1523s) done=200 skipped=0 failed=0
+[16:47:30]   210/270 cases (1716s) done=210 skipped=0 failed=0
+[16:51:59]   220/270 cases (1985s) done=220 skipped=0 failed=0
+[16:57:15]   230/270 cases (2302s) done=230 skipped=0 failed=0
+[17:03:33]   240/270 cases (2679s) done=240 skipped=0 failed=0
+[17:09:49]   250/270 cases (3055s) done=250 skipped=0 failed=0
+[17:16:08]   260/270 cases (3434s) done=260 skipped=0 failed=0
+[17:21:34]   270/270 cases (3760s) done=270 skipped=0 failed=0
+[17:21:34] Step 1 finished: 270 prepared, 0 already done, 0 failed

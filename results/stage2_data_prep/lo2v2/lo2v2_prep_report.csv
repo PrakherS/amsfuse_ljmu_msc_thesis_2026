@@ -1,0 +1,47 @@
+signal,item,value,note
+Runs,prepared,115,
+Runs,failed,0,
+Tests,tests per run (median),54.0,expected 54
+Tests,runs without exactly one correct test,1,
+Tests,test names treated as normal (label 0),correct,should be the one correct test
+Tests,distinct error test names,53,expected 53
+Tests,"length of correct tests, median s",96.5,
+Tests,"length of error tests, median s",104.0,
+Tests,share of seconds in error tests (%),98.25,
+Metrics,missing before filling (%),9.295,"cpu, mem, diskio and extras"
+Metrics,missing after 5 s fill (%),4.969,
+Metrics,seconds with no metric row at all (median per run),569.0,the pauses between tests
+Tests,seconds in gaps between tests (median per run),569.0,"label -1, not used"
+Metrics,missing in kind cpu (%),9.3,
+Metrics,missing in kind mem (%),9.28,
+Metrics,missing in kind diskio (%),9.3,
+Metrics,missing in kind net_rx (%),9.3,
+Metrics,missing in kind net_tx (%),9.3,
+Metrics,missing in kind net_err (%),9.3,
+Metrics,missing in kind mem_fail (%),9.3,
+Metrics,missing in service client (%),9.29,
+Metrics,missing in service code (%),9.29,
+Metrics,missing in service key (%),9.29,
+Metrics,missing in service refresh-token (%),9.29,
+Metrics,missing in service service (%),9.29,
+Metrics,missing in service token (%),9.29,
+Metrics,missing in service user (%),9.29,
+Metrics,missing in service mysqldb (%),9.29,
+Logs,raw lines (total),102958940,
+Logs,"lines without a time (exception lines, given the time of the line above)",22650659,
+Logs,lines outside the run's metric time range (dropped),0,
+Logs,lines kept (total),102958561,
+Logs,largest single log file (MB),1.5,access_token_form_urlencoded_400/light-oauth2-oauth2-client-1.log
+Logs,Drain templates,135,
+Logs,lines with level DEBUG (%),74.874,
+Logs,lines with level STACK (%),21.091,
+Logs,lines with level INFO (%),1.871,
+Logs,lines with level ERROR (%),1.256,
+Logs,lines with level NONE (%),0.908,
+Logs,lines with level WARN (%),0.0,
+Windows,10s windows,132305,label 1 share 96.3%
+Windows,10s windows covering two tests or a gap (mixed),18347,
+Windows,10s clean windows (not mixed),113958,of which 1966 normal (label 0)
+Windows,30s windows,65947,label 1 share 98.3%
+Windows,30s windows covering two tests or a gap (mixed),16104,
+Windows,30s clean windows (not mixed),49843,of which 853 normal (label 0)

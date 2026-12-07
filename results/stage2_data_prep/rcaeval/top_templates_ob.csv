@@ -1,0 +1,114 @@
+tpl_id,template,total_count
+0,conversion request successful,3423184
+1,request <*>,3273183
+4,GetCartAsync called with userId=<ID>,1317528
+3,Getting supported currencies...,1276833
+14,[GetQuote] <*> request,801160
+2,serving product page,746956
+8,received ad request <*>,668682
+9,"[Recv ListRecommendations] <*> <*> <*> '<ID>', <*>",467970
+12,view user cart,344208
+15,[Recv ListRecommendations] <*> <*> <*> <*> '<ID>'],304095
+19,received ad request <*> <*>,247772
+30,"[Recv ListRecommendations] <*> <*> '<ID>', <*> <*>",173608
+10,adding to cart,172604
+18,home,172520
+11,"AddItemAsync called with userId=<ID>, <*> quantity=<NUM>",172459
+7,ENV_PLATFORM is: gcp,171945
+6,"Detected Google metadata server: [<IP>], setting ENV_PLATFORM to GCP.",171945
+5,env platform is either empty or invalid,171944
+17,setting currency,114984
+25,[ShipOrder] <*> request,114498
+32,"[Recv ListRecommendations] product_ids=['<ID>', <*> <*> <*> <*>",81544
+20,placing order,57485
+21,"[PlaceOrder] user_id=""<ID>"" <*>",57443
+29,order placed,57252
+26,EmptyCartAsync called with userId=<ID>,57251
+22,PaymentService#Charge invoked with request <*>,57251
+23,Transaction processed: visa ending <NUM> Amount: <*>,57251
+24,payment went through (transaction_id: <ID>),57250
+27,A request to send order confirmation email to someone@example.com has been received.,57190
+28,"order confirmation email sent to ""someone@example.com",57190
+16,Checking CartService Health,25606
+38,"[Recv ListRecommendations] <*> '<ID>', <*> <*> <*>",22960
+44,[Recv ListRecommendations] <*> <*> <*> <*> 'LS<NUM>PSXUNUM'],10607
+42,[Recv ListRecommendations] <*> <*> <*> <*> 'OLJCESPC<NUM>Z'],10501
+41,"[Recv ListRecommendations] <*> 'LS<NUM>PSXUNUM', <*> <*> <*>",10477
+33,[Recv ListRecommendations] <*> <*> <*>,9389
+35,"[Recv ListRecommendations] <*> <*> '<NUM>VCHSJNUP', <*> <*>",9125
+31,[Recv ListRecommendations] <*> <*> <*> '<ID>'],7338
+36,[Recv ListRecommendations] <*> <*> <*> <*> '<NUM>SIQT<NUM>TOJO'],6570
+37,"[Recv ListRecommendations] <*> '<ID>', <*> <*>",4802
+83,failed to get product recommendations,4589
+45,[Recv ListRecommendations] <*> <*> <*> <*> 'L<NUM>ECAV<NUM>KIM'],4426
+39,"[Recv ListRecommendations] <*> '<NUM>SIQT<NUM>TOJO', <*> <*> <*>",4281
+13,[Recv ListRecommendations] <*> <*>,4206
+40,"[Recv ListRecommendations] <*> <*> '<ID>', <*>",2722
+34,[Recv ListRecommendations] <*>,2038
+43,"[Recv ListRecommendations] product_ids=['<ID>', <*> <*> <*>",1601
+50,[Recv ListRecommendations] <*> <*> <*> <*> '<NUM>VCHSJNUP'],1154
+46,<NUM>:M <NUM> <*> <NUM> <NUM>:<NUM>:<NUM> * <*> <*> <*> <*> <*> <*>,844
+89,"File <*> line <NUM>, in <*>",770
+47,<NUM>:C <NUM> <*> <NUM> <NUM>:<NUM>:<NUM> * DB saved on disk,422
+48,"<NUM>:C <NUM> <*> <NUM> <NUM>:<NUM>:<NUM> * Fork CoW for RDB: current <NUM> MB, peak <NUM> MB, average <NUM> MB",422
+49,<NUM>:M <NUM> <*> <NUM> <NUM>:<NUM>:<NUM> * Background saving terminated with success,422
+51,"[Recv ListRecommendations] product_ids=['<NUM>VCHSJNUP', <*> <*> <*>",249
+53,"[Recv ListRecommendations] <*> <*> 'OLJCESPC<NUM>Z', <*>",209
+52,"[Recv ListRecommendations] product_ids=['OLJCESPC<NUM>Z', <*> <*> <*>",177
+65,[Recv ListRecommendations] <*> <*> <*> 'OLJCESPC<NUM>Z'],159
+94,return <*>,140
+91,raise <*>,140
+64,"[Recv ListRecommendations] product_ids=['L<NUM>ECAV<NUM>KIM', <*> <*> <*>",99
+54,failed to retrieve ads,92
+66,"[Recv ListRecommendations] product_ids=['<NUM>SIQT<NUM>TOJO', <*> <*> <*>",88
+68,"[Recv ListRecommendations] product_ids=['LS<NUM>PSXUNUM', <*> <*> <*>",70
+88,Traceback (most recent call last):,70
+90,"response_or_iterator = behavior(argument, context)",70
+97,"return _end_unary_response_blocking(state, call, False, None)",70
+98,raise _InactiveRpcError(state) # pytype: disable=not-instantiable,70
+99,grpc._channel._InactiveRpcError: <_InactiveRpcError of RPC that terminated with:,70
+100,status = StatusCode.UNAVAILABLE,70
+101,"details = ""no healthy upstream",70
+102,"debug_error_string = ""UNKNOWN:Error received from peer <*> <*> <*> <*> <*>",70
+96,"result = invoker(request, metadata)",70
+95,"return self._intercept(request, metadata, client_info, invoker)",70
+92,"return behavior(request_or_iterator, context)",70
+93,cat_response = product_catalog_stub.ListProducts(demo_pb<NUM>.Empty()),70
+103,>,70
+69,<NUM>/<NUM>/<NUM> <NUM>:<NUM>:<NUM> traces export: context deadline exceeded: rpc error: code = <*> desc = <*> <*> <*>,62
+78,"failed to send order confirmation to ""someone@example.com"": rpc error: code = Unavailable desc = no healthy upstream",60
+75,Profiler disabled.,54
+80,listening on port: <NUM>,45
+84,initializing recommendationservice,32
+85,product catalog address: productcatalogservice:<NUM>,32
+67,[Recv ListRecommendations] <*> <*> <*> '<NUM>SIQT<NUM>TOJO'],31
+81,"Transient error StatusCode.DEADLINE_EXCEEDED encountered while exporting traces to jaeger-collector.telemetry:<NUM>, retrying in <NUM>s.",20
+79,starting the email service in dummy mode.,13
+70,Tracing enabled.,11
+71,Profiling disabled.,11
+86,starting grpc server at :<NUM>,7
+87,successfully parsed product catalog json,7
+76,Starting gRPC server on port <NUM>...,7
+77,CurrencyService gRPC server started on port <NUM>,7
+56,info: Microsoft.Hosting.Lifetime[<NUM>],6
+72,service config: &{productCatalogSvcAddr:productcatalogservice:<NUM> productCatalogSvcConn:<ID> cartSvcAddr:cartservice:<NUM> cartSvcConn:<ID> currencySvcAddr:currencyservice:<NUM> currencySvcConn:<ID> shippingSvcAddr:shippingservice:<NUM> shippingSvcConn:<ID> emailSvcAddr:emailservice:<NUM> emailSvcConn:<ID> paymentSvcAddr:paymentservice:<NUM> paymentSvcConn:<ID>},3
+73,"starting to listen on tcp: ""[::]:<NUM>",3
+61,*** server shut down,2
+60,*** shutting down gRPC ads server since JVM is shutting down,2
+57,Application is shutting down...,2
+74,"<NUM>/<NUM>/<NUM> <NUM>:<NUM>:<NUM> traces export: context deadline exceeded: rpc error: code = Unavailable desc = connection error: desc = ""transport: Error while dialing: dial tcp: lookup jaeger-collector.telemetry: i/o timeout",1
+58,<NUM>:M <NUM> Feb <NUM> <NUM>:<NUM>:<NUM> * User requested shutdown...,1
+62,<NUM>:M <NUM> Feb <NUM> <NUM>:<NUM>:<NUM> * DB saved on disk,1
+55,<NUM>:signal-handler (<NUM>) Received SIGTERM scheduling shutdown...,1
+59,<NUM>:M <NUM> Feb <NUM> <NUM>:<NUM>:<NUM> * Saving the final RDB snapshot before exiting.,1
+63,"<NUM>:M <NUM> Feb <NUM> <NUM>:<NUM>:<NUM> # Redis is now ready to exit, bye bye...",1
+82,"failed to send order confirmation to ""someone@example.com"": rpc error: code = Unavailable desc = upstream connect error or disconnect/reset before headers. reset reason: remote connection failure, transport failure reason: delayed connect error: <NUM>",1
+104,"Tracing enabled, but temporarily unavailable",1
+105,See https://github.com/GoogleCloudPlatform/microservices-demo/issues/<NUM> for more info.,1
+106,"Stats enabled, but temporarily unavailable",1
+107,Shipping Service listening on port :<NUM>,1
+108,PaymentService gRPC server started on port <NUM>,1
+109,Now listening on: http://[::]:<NUM>,1
+110,Application started. Press Ctrl+C to shut down.,1
+111,Hosting environment: Production,1
+112,Content root path: /app,1

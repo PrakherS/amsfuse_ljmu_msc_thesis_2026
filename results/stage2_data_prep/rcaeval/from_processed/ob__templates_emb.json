@@ -1,0 +1,27 @@
+{
+ "model": "distilbert-base-uncased",
+ "frozen": true,
+ "pooling": "mean over tokens",
+ "max_length": 64,
+ "n_templates": 113,
+ "dim": 768,
+ "dtype": "float16",
+ "device": "cpu",
+ "seconds": 12.2,
+ "placeholder_words": {
+  "<\\*>": " value ",
+  "<NUM>": " number ",
+  "<ID>": " id ",
+  "<IP>": " address ",
+  "<UUID>": " id ",
+  "<HEX>": " id ",
+  "<[A-Z]+>": " value "
+ },
+ "examples": {
+  "conversion request successful": "conversion request successful",
+  "request <*>": "request value",
+  "serving product page": "serving product page",
+  "Getting supported currencies...": "Getting supported currencies...",
+  "GetCartAsync called with userId=<ID>": "GetCartAsync called with userId= id"
+ }
+}

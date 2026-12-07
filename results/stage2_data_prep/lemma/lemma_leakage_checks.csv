@@ -1,0 +1,3 @@
+check,value,expected
+windows inside the scaling baseline (first hour),0.0,0
+time-only control AUC (window start),1.0,"1.0: one incident, so time gives the label away; time is never a model input"

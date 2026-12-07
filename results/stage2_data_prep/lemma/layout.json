@@ -1,0 +1,68 @@
+{
+ "system": "lemma",
+ "services": [
+  "details-v1",
+  "mongodb-v1",
+  "productpage-v1",
+  "ratings-v1",
+  "ratings-v2",
+  "reviews-v1",
+  "reviews-v2",
+  "reviews-v3"
+ ],
+ "kinds": [
+  "cpu",
+  "mem",
+  "diskio",
+  "socket",
+  "workload",
+  "error",
+  "latency-50",
+  "latency-90"
+ ],
+ "extra_kinds": [
+  "net_rx_bytes",
+  "net_tx_bytes",
+  "net_rx_packets",
+  "net_tx_packets",
+  "istio:Bytes_Received_from_Incoming_TCP_Connection",
+  "istio:Bytes_Received_from_Outgoing_TCP_Connection",
+  "istio:Bytes_Sent_on_Outgoing_TCP_Connection",
+  "istio:Bytes_Sent_to_Incoming_TCP_Connection",
+  "istio:Incoming_Request_Duration_by_Source",
+  "istio:Incoming_Success_Rate_non5xxresponses_By_Source",
+  "istio:Outgoing_Request_Duration_by_Destination",
+  "istio:Outgoing_Requests_by_Destination_And_Response_Code",
+  "istio:Outgoing_Success_Rate_non5xxresponses_By_Destination"
+ ],
+ "baseline_s": 3600,
+ "windows": [
+  10,
+  30,
+  60
+ ],
+ "stride": {
+  "10": 5,
+  "30": 10,
+  "60": 20
+ },
+ "window_counts": {
+  "10": {
+   "windows": 34679,
+   "label_1": 18120,
+   "transition": 1
+  },
+  "30": {
+   "windows": 17338,
+   "label_1": 9060,
+   "transition": 2
+  },
+  "60": {
+   "windows": 8668,
+   "label_1": 4530,
+   "transition": 2
+  }
+ },
+ "log_templates": 108,
+ "prep_version": "1.0"
+}

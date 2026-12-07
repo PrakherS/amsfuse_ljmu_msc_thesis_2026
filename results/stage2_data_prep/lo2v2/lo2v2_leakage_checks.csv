@@ -1,0 +1,14 @@
+split,check,value,expected
+0,"runs shared between train, val, test",0.0,0
+0,"time-only control AUC (window start, test runs)",0.633,close to 0.5: time should not give the label away
+1,"runs shared between train, val, test",0.0,0
+1,"time-only control AUC (window start, test runs)",0.576,close to 0.5: time should not give the label away
+2,"runs shared between train, val, test",0.0,0
+2,"time-only control AUC (window start, test runs)",0.537,close to 0.5: time should not give the label away
+3,"runs shared between train, val, test",0.0,0
+3,"time-only control AUC (window start, test runs)",0.507,close to 0.5: time should not give the label away
+4,"runs shared between train, val, test",0.0,0
+4,"time-only control AUC (window start, test runs)",0.501,close to 0.5: time should not give the label away
+-,test-length control AUC (test length predicts error test),0.53,close to 0.5
+-,test-position control AUC (position in run predicts error test),0.488,close to 0.5
+-,correct tests inside the 300 s baseline (not used for windows),9.0,a few runs

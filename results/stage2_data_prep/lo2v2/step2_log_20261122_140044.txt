@@ -1,0 +1,4 @@
+[13:56:27] finalising 115 runs
+[13:57:45] Drain on 698,635 unique masked log messages
+[14:00:16] 135 templates
+[14:00:44] windows: {10: {'windows': 132305, 'label_1': 127356, 'mixed': 18347, 'clean': 113958, 'clean_label_0': 1966}, 30: {'windows': 65947, 'label_1': 64804, 'mixed': 16104, 'clean': 49843, 'clean_label_0': 853}}

@@ -1,0 +1,53 @@
+signal,item,value,note
+Case,seconds recorded,177001,49.2 hours
+Case,seconds before the fault (normal),86400,
+Case,seconds after the fault starts,90601,
+Layout,services,8,"details-v1, mongodb-v1, productpage-v1, ratings-v1, ratings-v2, reviews-v1, reviews-v2, reviews-v3"
+Metrics,RCAEval kinds filled,"cpu, mem, workload, error",
+Metrics,extra metrics,13,"net_rx_bytes, net_tx_bytes, net_rx_packets, net_tx_packets, istio:Bytes_Received_from_Incoming_TCP_Connection, istio:Bytes_Received_from_Outgoing_TCP_Connection, istio:Bytes_Sent_on_Outgoing_TCP_Connection, istio:Bytes_Sent_to_Incoming_TCP_Connection, istio:Incoming_Request_Duration_by_Source, istio:Incoming_Success_Rate_non5xxresponses_By_Source, istio:Outgoing_Request_Duration_by_Destination, istio:Outgoing_Requests_by_Destination_And_Response_Code, istio:Outgoing_Success_Rate_non5xxresponses_By_Destination"
+Metrics,seconds with a value: cpu (%),100.0,
+Metrics,seconds with a value: mem (%),100.0,
+Metrics,seconds with a value: workload (%),100.0,
+Metrics,seconds with a value: error (%),98.01,
+Metrics,seconds with a value: net_rx_bytes (%),100.0,
+Metrics,seconds with a value: net_tx_bytes (%),100.0,
+Metrics,seconds with a value: net_rx_packets (%),100.0,
+Metrics,seconds with a value: net_tx_packets (%),100.0,
+Metrics,seconds with a value: istio:Bytes_Received_from_Incoming_TCP_Connection (%),100.0,
+Metrics,seconds with a value: istio:Bytes_Received_from_Outgoing_TCP_Connection (%),100.0,
+Metrics,seconds with a value: istio:Bytes_Sent_on_Outgoing_TCP_Connection (%),100.0,
+Metrics,seconds with a value: istio:Bytes_Sent_to_Incoming_TCP_Connection (%),100.0,
+Metrics,seconds with a value: istio:Incoming_Request_Duration_by_Source (%),91.33,
+Metrics,seconds with a value: istio:Incoming_Success_Rate_non5xxresponses_By_Source (%),91.34,
+Metrics,seconds with a value: istio:Outgoing_Request_Duration_by_Destination (%),80.2,
+Metrics,seconds with a value: istio:Outgoing_Requests_by_Destination_And_Response_Code (%),100.0,
+Metrics,seconds with a value: istio:Outgoing_Success_Rate_non5xxresponses_By_Destination (%),80.21,
+Metrics,Istio Bytes_Received_from_Incoming_TCP_Connection: files / empty,136,119
+Metrics,Istio Bytes_Received_from_Outgoing_TCP_Connection: files / empty,136,119
+Metrics,Istio Bytes_Sent_on_Outgoing_TCP_Connection: files / empty,136,119
+Metrics,Istio Bytes_Sent_to_Incoming_TCP_Connection: files / empty,136,119
+Metrics,Istio Incoming_Request_Duration_by_Source: files / empty,136,17
+Metrics,Istio Incoming_Requests_by_Source_And_Response_Code: files / empty,136,17
+Metrics,Istio Incoming_Success_Rate_non5xxresponses_By_Source: files / empty,136,17
+Metrics,Istio Outgoing_Request_Duration_by_Destination: files / empty,136,85
+Metrics,Istio Outgoing_Requests_by_Destination_And_Response_Code: files / empty,136,85
+Metrics,Istio Outgoing_Success_Rate_non5xxresponses_By_Destination: files / empty,136,85
+Logs,application log records read,12739025,app-* folders only
+Logs,book-info records,11817219,
+Logs,book-info lines kept,11817212,
+Logs,empty / bad time / outside the recording,7 / 0 / 0,
+Logs,unique masked messages -> Drain templates,378 -> 108,
+Logs,services with logs,8,"details-v1, mongodb-v1, productpage-v1, ratings-v1, ratings-v2, reviews-v1, reviews-v2, reviews-v3"
+Logs,lines with level DEBUG (%),48.436,
+Logs,lines with level NONE (%),39.621,
+Logs,lines with level INFO (%),11.942,
+Logs,lines with level ERROR (%),0.001,
+Logs,lines with level WARN (%),0.0,
+Logs,lines with level STACK (%),0.0,
+Traces,spans read,9944941,
+Traces,book-info spans kept,9944941,
+Traces,spans whose parent was found (%),27.5,parents in another file are not found
+Traces,service edges,9,"details-v1, istio-ingressgateway, productpage-v1, ratings-v1, ratings-v2, reviews-v1, reviews-v2, reviews-v3"
+Windows,10s windows,34679,"label 1 share 52.3%, 1 transition"
+Windows,30s windows,17338,"label 1 share 52.3%, 2 transition"
+Windows,60s windows,8668,"label 1 share 52.3%, 2 transition"

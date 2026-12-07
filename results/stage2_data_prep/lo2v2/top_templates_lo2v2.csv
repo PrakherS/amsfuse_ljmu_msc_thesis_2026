@@ -1,0 +1,136 @@
+tpl_id,template,total_count
+19,ApiNormalisedPath <init>: normalised = <*>,21307054
+7,at <*>,20783036
+11,ApiNormalisedPath <init>: path = <*> base path is set to: null,12897603
+13,ApiNormalisedPath <init>: path <*>,8407135
+20,TypeValidator debug: validate( <*> <*> <*>,6390446
+40,"TypeValidator debug: validate( ""Basic <*> ""Basic <*> <*>",2725307
+54,JwtIssuer getPrivateKey: filename = primary.jks key = selfsigned,1934471
+5,Config getConfigStream: Config loaded from externalized folder for <*> in /config,1925660
+10,TypeValidator debug: validate( <*> <*> <*> <*>,1864915
+53,Oauth<NUM>TokenPostHandler handleClientCredentials: scope = null,1552883
+21,RequiredValidator debug: validate( <*> <*> <*> <*> requestBody),1520030
+35,security transition: Authentication outcome was <*> with method <*> for /oauth<NUM>/code,1482664
+25,FormatValidator debug: validate( <*> <*> <*>,1342591
+48,EnumValidator debug: validate( <*> <*> <*>,761152
+17,LightIdentityManager verify: Get Authenticator implementation from service factory with clazz = interface com.networknt.oauth.auth.DefaultAuth,743187
+45,security handleRequest: Setting authentication required for exchange HttpServerExchange{ GET /oauth<NUM>/code},742525
+47,LightBasicAuthenticationMechanism authenticate: Found basic auth header %s (decoded using charset %s) in %s,742415
+44,LightIdentityManager verify: LightPasswordCredential with clientAuthClass = null,741875
+46,security authTransition: Authentication result was <*> for /oauth<NUM>/code,741378
+57,"security authenticate: Attempting to authenticate /oauth<NUM>/code, authentication required: true",741098
+16,Oauth<NUM>CodeGetHandler handleRequest: params,733137
+49,"security authenticationComplete: Authenticated as admin, roles [admin, user]",732191
+34,Oauth<NUM>CodeGetHandler handleRequest: redirectUri = <*>,710222
+36,RefreshTokenMapStore load: <*>,667147
+29,UserMapStore load: <*>,651195
+24,at <*> Source),569105
+28,ServiceMapStore load: <*>,529038
+30,EnumValidator debug: validate( <*> <*> <*> <*>,505869
+66,"LightHttpHandler setExchangeStatus: {""statusCode"":<NUM>,""code"":""<ID>"",""message"":""REFRESH_TOKEN_NOT_FOUND"",""description"":""Refresh token <*> is not found."",""severity"":""ERROR""}",488447
+32,UserMapStore store: <*>,480127
+43,RefreshTokenMapStore store: Store:<ID>,373802
+18,ClientMapStore load: <*>,352743
+15,ServiceMapStore store: <*>,347490
+33,PropertiesValidator debug: validate( <*> <*> <*> <*> requestBody),339430
+31,"TypeValidator debug: validate( <*> <*> <*> write"",""ownerId"":""admin"",""host"":""lightapi.net""}, <*>",334900
+14,"TypeValidator debug: validate( <*> <*> <*> write"",""redirectUri"":""http://localhost:<NUM>/authorization"",""ownerId"":""admin"",""host"":""lightapi.net""}, <*>",329208
+67,Oauth<NUM>RefreshTokenRefreshTokenDeleteHandler handleRequest: refreshToken = <*>,318283
+62,Oauth<NUM>RefreshTokenRefreshTokenGetHandler handleRequest: refreshToken = <*>,317324
+52,Oauth<NUM>RefreshTokenGetHandler handleRequest: userId = % page = <NUM> pageSize = <NUM>,314536
+70,Oauth<NUM>TokenPostHandler handleAuthorizationCode: code = <*> redirectUri = http://localhost:<NUM>/authorization,272256
+26,LightHttpHandler setExchangeStatus: <*> <*> <*>,259182
+22,error-response debugf: Setting error code <NUM> for exchange HttpServerExchange{ <*> <*>,256529
+23,java.lang.RuntimeException: null,256444
+58,Oauth<NUM>TokenPostHandler handleAuthorizationCode: variable from codeMap cache userId = admin redirectUri = http://localhost:<NUM>/authorization scope = null userType = null roles = admin user remember = null,255779
+64,ClientMapStore delete: <*>,255713
+59,ExceptionHandler handleRequest: Exception:,254807
+42,RefreshTokenMapStore delete: Delete:<ID>,207742
+41,RequiredValidator debug: validate( <*> <*> requestBody),192753
+50,ClientMapStore store: Store:<ID>,184178
+55,"java.lang.RuntimeException: java.sql.SQLIntegrityConstraintViolationException: Cannot delete or update a parent row: a foreign key constraint fails (`oauth<NUM>`.`refresh_token`, CONSTRAINT `refresh_token_ibfk_<NUM>` FOREIGN KEY (`client_id`) REFERENCES `client` (`client_id`))",179387
+65,"Caused by: java.sql.SQLIntegrityConstraintViolationException: Cannot delete or update a parent row: a foreign key constraint fails (`oauth<NUM>`.`refresh_token`, CONSTRAINT `refresh_token_ibfk_<NUM>` FOREIGN KEY (`client_id`) REFERENCES `client` (`client_id`))",178394
+73,PropertiesValidator debug: validate( <*> <*> requestBody),170624
+68,ServiceEndpointMapStore delete: <*>,169685
+38,ServiceMapStore delete: <*>,169662
+60,java.lang.NullPointerException: Null key is not allowed!,163527
+63,UserMapStore delete: <*>,158738
+71,Oauth<NUM>TokenPostHandler handleRefreshToken: refreshToken = <ID> scope = null,156235
+56,... <NUM> more,91702
+37,"Feb <NUM>, <NUM> <NUM>:<NUM>:<NUM> <*> <*>",91296
+61,"SEVERE: [<IP>]:<NUM> [dev] [<NUM>] java.sql.SQLIntegrityConstraintViolationException: Cannot delete or update a parent row: a foreign key constraint fails (`oauth<NUM>`.`refresh_token`, CONSTRAINT `refresh_token_ibfk_<NUM>` FOREIGN KEY (`client_id`) REFERENCES `client` (`client_id`))",89502
+51,"java.sql.SQLIntegrityConstraintViolationException: Cannot delete or update a parent row: a foreign key constraint fails (`oauth<NUM>`.`refresh_token`, CONSTRAINT `refresh_token_ibfk_<NUM>` FOREIGN KEY (`client_id`) REFERENCES `client` (`client_id`))",89387
+69,at ------ submitted from ------.(Unknown Source),87991
+72,Oauth<NUM>TokenPostHandler handleRequest: <*>,59612
+79,ValidatorHandler handleRequest: There is an Validation Error:,43434
+80,"LightHttpHandler setExchangeStatus: {""statusCode"":<NUM>,""code"":""<ID>"",""message"":""VALIDATOR_REQUEST_PARAMETER_QUERY_MISSING"",""description"":""Query parameter <*> is required on path <*> but not found in request."",""severity"":""ERROR""}",30018
+74,"com.networknt.exception.ApiException: {""statusCode"":<NUM>,""code"":""<ID>"",""message"":""REFRESH_TOKEN_NOT_FOUND"",""description"":""Refresh token <ID> is not found."",""severity"":""ERROR""}",22939
+27,"LightHttpHandler setExchangeStatus: <*> <*> is not found."",""severity"":""ERROR""}",22123
+77,com.networknt.exception.ApiException: <*> <*> is not <*>,13889
+102,"TypeValidator debug: validate( ""read write"", <*> <*> requestBody.scope)",11366
+104,"LightHttpHandler setExchangeStatus: {""statusCode"":<NUM>,""code"":""<ID>"",""message"":""VALIDATOR_SCHEMA"",""description"":""Schema Validation Error - response_type: does not have a value in the enumeration [code]"",""severity"":""ERROR""}",10203
+96,security sendChallenges: Sending authentication challenge for HttpServerExchange{ GET /oauth<NUM>/code},9556
+97,"security authenticationFailed: Authentication failed with message <ID>: Authentication failed, requested user name 'admin' and mechanism BASIC for HttpServerExchange{ GET /oauth<NUM>/code}",9550
+95,LightBasicAuthenticationMechanism sendChallenge: Sending basic auth challenge %s for %s,9535
+85,Caused by: java.lang.NullPointerException: null,4938
+84,com.hazelcast.nio.serialization.HazelcastSerializationException: Failed to serialize <*>,4905
+93,"LightHttpHandler setExchangeStatus: {""statusCode"":<NUM>,""code"":""<ID>"",""message"":""INVALID_CODE_CHALLENGE_METHOD"",""description"":""Invalid PKCE code challenge method invalid."",""severity"":""ERROR""}",4681
+9,"HikariPool logPoolState: HikariPool-<NUM> - Pool stats (total=<NUM>, active=<NUM>, idle=<NUM>, waiting=<NUM>)",4557
+88,"com.networknt.exception.ApiException: <*> codeVerifier length <*> <*> limit , codeVerifier = <*>",4392
+105,"LightHttpHandler setExchangeStatus: {""statusCode"":<NUM>,""code"":""<ID>"",""message"":""CODE_CHALLENGE_TOO_LONG"",""description"":""PKCE codeChallenge length over upper limit, codeChallenge = <ID>"",""severity"":""ERROR""}",4278
+78,"LightHttpHandler setExchangeStatus: {""statusCode"":<NUM>,""code"":""<ID>"",""message"":""INVALID_CODE_CHALLENGE_FORMAT"",""description"":""PKCE codeChallenge format is invalid, codeChallenge = ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ"",""severity"":""ERROR""}",4270
+87,"LightHttpHandler setExchangeStatus: {""statusCode"":<NUM>,""code"":""<ID>"",""message"":""PASSWORD_PASSWORDCONFIRM_NOT_MATCH"",""description"":""Password <ID> and PasswordConfirm <ID> are not matched."",""severity"":""ERROR""}",4015
+99,"LightHttpHandler setExchangeStatus: {""statusCode"":<NUM>,""code"":""<ID>"",""message"":""UNSUPPORTED_GRANT_TYPE"",""description"":""Unsupported grant type unsupported_grant. Only authorization_code and client_credentials are supported."",""severity"":""ERROR""}",3666
+82,"TypeValidator debug: validate( ""Bearer incorrect_token"", ""Bearer incorrect_token"", authorization)",3648
+81,"com.networknt.exception.ApiException: {""statusCode"":<NUM>,""code"":""<ID>"",""message"":""INVALID_AUTHORIZATION_HEADER"",""description"":""Invalid authorization header Bearer incorrect_token. Basic authentication with credentials is required."",""severity"":""ERROR""}",3587
+75,java.lang.NullPointerException: null,3540
+76,"LightHttpHandler setExchangeStatus: {""statusCode"":<NUM>,""code"":""<ID>"",""message"":""UNABLE_TO_PARSE_FORM_DATA"",""description"":""Unable to parse x-www-form-urlencoded form data."",""severity"":""ERROR""}",3477
+106,"com.networknt.exception.ApiException: {""statusCode"":<NUM>,""code"":""<ID>"",""message"":""INVALID_BASIC_CREDENTIALS"",""description"":""Invalid Basic credentials ."",""severity"":""ERROR""}",3415
+98,"com.networknt.exception.ApiException: {""statusCode"":<NUM>,""code"":""<ID>"",""message"":""UNAUTHORIZED_CLIENT"",""description"":""Unauthorized client with wrong client secret."",""severity"":""ERROR""}",3286
+109,"com.networknt.exception.ApiException: {""statusCode"":<NUM>,""code"":""<ID>"",""message"":""MISSING_AUTHORIZATION_HEADER"",""description"":""Missing authorization header. client credentials must be passed in as Authorization header."",""severity"":""ERROR""}",3269
+101,"TypeValidator debug: validate( <*> <*> <*> write"",""ownerId"":""nouser"",""host"":""lightapi.net""}, <*>",3136
+92,"LightHttpHandler setExchangeStatus: {""statusCode"":<NUM>,""code"":""<ID>"",""message"":""PASSWORD_OR_PASSWORDCONFIRM_EMPTY"",""description"":""Password <ID> or PasswordConfirm null is empty."",""severity"":""ERROR""}",2715
+91,"LightHttpHandler setExchangeStatus: {""statusCode"":<NUM>,""code"":""<ID>"",""message"":""SERVICE_NOT_FOUND"",""description"":""Service is not found."",""severity"":""ERROR""}",1847
+94,"LightHttpHandler setExchangeStatus: {""statusCode"":<NUM>,""code"":""<ID>"",""message"":""VALIDATOR_SCHEMA"",""description"":""Schema Validation Error - requestBody.clientType: does not have a value in the enumeration [confidential, public, trusted, external]"",""severity"":""ERROR""}",1774
+108,"LightHttpHandler setExchangeStatus: {""statusCode"":<NUM>,""code"":""<ID>"",""message"":""VALIDATOR_SCHEMA"",""description"":""Schema Validation Error - requestBody.clientProfile: does not have a value in the enumeration [webserver, browser, mobile, service, batch]"",""severity"":""ERROR""}",1659
+86,"LightHttpHandler setExchangeStatus: {""statusCode"":<NUM>,""code"":""<ID>"",""message"":""INCORRECT_PASSWORD"",""description"":""Incorrect password."",""severity"":""ERROR""}",1619
+107,"com.networknt.exception.ApiException: {""statusCode"":<NUM>,""code"":""<ID>"",""message"":""CODE_VERIFIER_FAILED"",""description"":""PKCE verification failed"",""severity"":""ERROR""}",1514
+103,"TypeValidator debug: validate( {""clientType"":""public"",""clientProfile"":""mobile"",""clientName"":""<ID>"",""clientDesc"":""<ID>"",""scope"":""read write"",""redirectUri"":""http://localhost:<NUM>/authorization"",""ownerId"":""nouser"",""host"":""lightapi.net""}, {""clientType"":""public"",""clientProfile"":""mobile"",""clientName"":""<ID>"",""clientDesc"":""<ID>"",""scope"":""read write"",""redirectUri"":""http://localhost:<NUM>/authorization"",""ownerId"":""nouser"",""host"":""lightapi.net""}, requestBody)",1471
+100,"LightHttpHandler setExchangeStatus: {""statusCode"":<NUM>,""code"":""<ID>"",""message"":""SERVICE_ID_EXISTS"",""description"":""Service id <*> exists."",""severity"":""ERROR""}",1151
+83,... <NUM> common frames omitted,788
+111,HikariConfig logConfiguration: HikariPool-<NUM> - configuration:,330
+8,HikariConfig logConfiguration: <*>,290
+90,HikariPool <*> HikariPool-<NUM> - Added connection <*>,200
+89,PoolBase quietlyCloseConnection: HikariPool-<NUM> - Closing connection <*> (connection has passed maxLifetime),133
+112,"HikariPool logPoolState: HikariPool-<NUM> - After adding stats (total=<NUM>, active=<NUM>, idle=<NUM>, waiting=<NUM>)",75
+2,Config getConfigStream: Trying to load config from classpath directory for file <*>,68
+1,Config getConfigStream: Unable to load config from externalized folder for <*> in /config,62
+116,undertow <clinit>: JDK<NUM> ALPN Hack failed,59
+117,AlgorithmFactory->KeyManagementAlgorithm registerAlgorithm: <*> registered for alg algorithm <*>,49
+115,"INFO: [<IP>]:<NUM> [dev] [<NUM>] processors=<NUM>, physical.memory.total=<NUM>G, <*> swap.space.total=<NUM>G, swap.space.free=<NUM>G, heap.memory.used=<NUM>M, <*> heap.memory.total=<NUM>G, heap.memory.max=<NUM>G, heap.memory.used/total=<NUM>%, heap.memory.used/max=<NUM>%, minor.gc.count=<NUM>, minor.gc.time=<NUM>ms, major.gc.count=<NUM>, major.gc.time=<NUM>ms, load.process=<NUM>%, load.system=<NUM>%, load.systemAverage=<NUM>, thread.count=<NUM>, thread.peakCount=<NUM>, <*> event.q.size=<NUM>, executor.q.async.size=<NUM>, executor.q.client.size=<NUM>, executor.q.client.query.size=<NUM>, executor.q.client.blocking.size=<NUM>, executor.q.query.size=<NUM>, executor.q.scheduled.size=<NUM>, executor.q.io.size=<NUM>, executor.q.system.size=<NUM>, executor.q.operations.size=<NUM>, executor.q.priorityOperation.size=<NUM>, operations.completed.count=<NUM>, executor.q.mapLoad.size=<NUM>, executor.q.mapLoadAllKeys.size=<NUM>, executor.q.cluster.size=<NUM>, executor.q.response.size=<NUM>, operations.running.count=<NUM>, operations.pending.invocations.percentage=<NUM>%, operations.pending.invocations.count=<NUM>, proxy.count=<NUM>, clientEndpoint.count=<NUM>, connection.active.count=<NUM>, client.connection.count=<NUM>, connection.count=<NUM>",34
+4,"Config <*> Trying to load <*> with extension yaml, yml or json by using default loading method.",34
+121,Config getConfigStream: Config loaded from default folder for <*>,31
+113,AlgorithmFactory->JsonWebSignatureAlgorithm registerAlgorithm: <*> registered for alg algorithm <*>,25
+12,"JsonMetaSchema newValidator: Unknown keyword components - you should define your own Meta Schema. If the keyword is irrelevant for validation, just use a NonValidationKeyword",24
+110,ServiceMapStore loadAllKeys: loadAllKeys is called,21
+120,UserMapStore loadAllKeys: loadAllKeys is called,18
+118,PoolBase quietlyCloseConnection: HikariPool-<NUM> - Closing connection <*> (connection was evicted),17
+122,HikariDataSource getConnection: HikariPool-<NUM> - Start completed.,15
+114,AlgorithmFactory->ContentEncryptionAlgorithm registerAlgorithm: <*> registered for enc algorithm <ID>,14
+0,Config getConfigStream: Unable to load config <*> Looking for the same file name with extension <*>,13
+119,ClientMapStore loadAllKeys: loadAllKeys is called,13
+39,RsaUsingShaAlgorithm$<ID> isAvailable: <ID> vai <ID> is NOT available from the underlying JCE (org.jose<NUM>j.lang.JoseException: Unable to get an implementation of algorithm name: <ID>; caused by: java.security.NoSuchAlgorithmException: <ID> Signature not available).,11
+124,AlgorithmFactory->JsonWebSignatureAlgorithm registerAlgorithm: <ID> is unavailable so will not be registered for alg algorithms.,10
+123,ServiceEndpointMapStore loadAllKeys: loadAllKeys is called,9
+3,"Unable to load config 'values' with extension yml, yaml and json from external config, application config and module config. Please ignore this message if you are sure that your application is not using this config file.",8
+130,RefreshTokenMapStore loadAllKeys: loadAllKeys is called,7
+6,nio run: Started channel thread 'XNIO-<NUM> <*> selector <*>,6
+126,AlgorithmFactory->CompressionAlgorithm registerAlgorithm: <*> registered for zip algorithm DEF,6
+125,"AlgorithmFactoryFactory initialize: Initializing jose<NUM>j (running with Java <NUM>.<NUM> from Azul Systems, Inc. at /opt/jre with [SUN version <NUM>, SunRsaSign version <NUM>, SunEC version <NUM>, SunJSSE version <NUM>, SunJCE version <NUM>, SunJGSS version <NUM>, SunSASL version <NUM>, XMLDSig version <NUM>, JdkLDAP version <NUM>, SunPKCS<NUM> version <NUM>] security providers installed)...",5
+129,java.lang.NoSuchFieldException: handshaker,5
+128,request apply: Using ALPN provider JDK<NUM>AlpnProvider for connector at /<IP>,3
+134,"AlgorithmFactoryFactory initialize: JWE key management algorithms: [<ID>, RSA-OAEP, <ID>, dir, <ID>, <ID>, <ID>, ECDH-ES, ECDH-ES+<ID>, ECDH-ES+<ID>, ECDH-ES+<ID>, <ID>+<ID>, <ID>+<ID>, <ID>+<ID>, <ID>, <ID>, <ID>]",3
+133,"AlgorithmFactoryFactory initialize: JWE content encryption algorithms: [<ID>, <ID>, <ID>, <ID>, <ID>, <ID>]",3
+127,"AlgorithmFactoryFactory initialize: JWS signature algorithms: [none, <ID>, <ID>, <ID>, <ID>, <ID>, <ID>, <ID>, <ID>, <ID>]",2
+131,AlgorithmFactoryFactory initialize: JWE compression algorithms: [DEF],2
+132,HikariDataSource getConnection: HikariPool-<NUM> - Starting...,1

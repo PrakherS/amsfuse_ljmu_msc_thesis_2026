@@ -1,0 +1,108 @@
+{
+ "system": "lo2v2",
+ "services": [
+  "client",
+  "code",
+  "key",
+  "refresh-token",
+  "service",
+  "token",
+  "user",
+  "mysqldb"
+ ],
+ "kinds": [
+  "cpu",
+  "mem",
+  "diskio",
+  "socket",
+  "workload",
+  "error",
+  "latency-50",
+  "latency-90"
+ ],
+ "extra_kinds": [
+  "net_rx",
+  "net_tx",
+  "net_err",
+  "mem_fail"
+ ],
+ "kinds_filled": [
+  "cpu",
+  "mem",
+  "diskio"
+ ],
+ "metric_map": {
+  "cpu": [
+   [
+    "container_cpu_usage_seconds_total"
+   ],
+   "rate"
+  ],
+  "mem": [
+   [
+    "container_memory_working_set_bytes"
+   ],
+   "level"
+  ],
+  "diskio": [
+   [
+    "container_fs_reads_bytes_total",
+    "container_fs_writes_bytes_total"
+   ],
+   "rate"
+  ],
+  "net_rx": [
+   [
+    "container_network_receive_bytes_total"
+   ],
+   "rate"
+  ],
+  "net_tx": [
+   [
+    "container_network_transmit_bytes_total"
+   ],
+   "rate"
+  ],
+  "net_err": [
+   [
+    "container_network_receive_errors_total",
+    "container_network_transmit_errors_total"
+   ],
+   "rate"
+  ],
+  "mem_fail": [
+   [
+    "container_memory_failures_total"
+   ],
+   "rate"
+  ]
+ },
+ "baseline_s": 300,
+ "windows": [
+  10,
+  30
+ ],
+ "stride": {
+  "10": 5,
+  "30": 10
+ },
+ "log_templates": 135,
+ "window_counts": {
+  "10": {
+   "windows": 132305,
+   "label_1": 127356,
+   "mixed": 18347,
+   "clean": 113958,
+   "clean_label_0": 1966
+  },
+  "30": {
+   "windows": 65947,
+   "label_1": 64804,
+   "mixed": 16104,
+   "clean": 49843,
+   "clean_label_0": 853
+  }
+ },
+ "n_runs": 115,
+ "prep_version": "1.4"
+}

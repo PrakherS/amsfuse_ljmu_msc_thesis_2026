@@ -1,0 +1,109 @@
+tpl_id,template,total_count
+3,urllib<NUM>.connectionpool: Starting new HTTP connection (<NUM>): <*>,2955646
+4,"urllib<NUM>.connectionpool: <*> ""GET <*> HTTP/<NUM>"" <NUM> <NUM>",2768081
+7,"<IP> - - ""GET /details/<NUM> HTTP/<NUM>"" <NUM> <NUM>",1411200
+2,- -> /details/<NUM>,1411200
+8,"werkzeug: <IP> - - [<NUM>/Jun/<NUM> <NUM>:<NUM>:<NUM>] ""GET <*> HTTP/<NUM>"" <NUM> -",1411200
+1,GET /ratings/<NUM>,739808
+0,I NETWORK [listener] connection accepted from <IP> #<NUM> (<NUM> <*> now open),369904
+5,"I NETWORK [<ID>] received client metadata from <IP> <ID>: { driver: { name: ""nodejs"", version: ""<NUM>.<NUM>"" }, os: { type: ""Linux"", name: ""linux"", architecture: ""x<NUM>"", version: ""<NUM>.<NUM>-<NUM>.<NUM>.<ID>.<ID>"" }, platform: ""'Node.js v<NUM>.<NUM>, LE (legacy)"" }",369904
+6,I NETWORK [<ID>] end connection <IP> (<NUM> <*> now open),369904
+9,istio-proxy info <*> Connectivity change to <*>,3132
+64,[err] <*>,2494
+12,"istio-proxy info pickfirstBalancer: HandleSubConnStateChange: <ID>, <*> <nil>}",1566
+11,"istio-proxy info transport: loopyWriter.run returning. connection error: desc = ""transport is closing""",783
+10,"istio-proxy info Subchannel picks a new address ""istiod-basic.istio-system.svc:<NUM>"" to connect",783
+13,"istio-proxy warning envoy config [bazel-out/k<NUM>-opt/bin/external/envoy/source/common/config/_virtual_includes/grpc_stream_lib/common/config/grpc_stream.h:<NUM>] StreamAggregatedResources gRPC config stream closed: <NUM>,",782
+14,istio-proxy info sds resource:default pushed key/cert pair to proxy,76
+29,] <ID>: Internal Server Error. <br> Exception Message: <*> <*> <*> <*>,70
+26,Java heap space,64
+15,istio-proxy info sds Dynamic push for secret default,64
+91,at <*>,58
+25,"] Application {http://rest.application/}LibertyRestEndpoint has thrown exception, unwinding now",36
+32,at java/lang/ThreadGroup.uncaughtException (ThreadGroup.java:<NUM>),34
+35,at <*> (BaseTraceService.java:<NUM>),33
+19,<ID> JVM requested <*> dump using <*> in response to an event,26
+22,<ID> <*> dump written to <*>,20
+27,] Exception in handleFault on interceptor org.apache.cxf.jaxrs.interceptor.JAXRSDefaultFaultOutInterceptor@<ID>,17
+42,at <*> (TimeZoneNameUtility.java:<NUM>),15
+44,at <*> (SimpleDateFormat.java:<NUM>),14
+18,"<ID> Processing dump event ""systhrow"", detail ""java/lang/OutOfMemoryError"" at <NUM>/<NUM>/<NUM> <NUM>:<NUM>:<NUM> - please wait.",13
+24,"<ID> Processed dump event ""systhrow"", detail ""java/lang/OutOfMemoryError"".",13
+36,at java/lang/Thread.uncaughtException (Thread.java:<NUM>),12
+17,istio-proxy info cache GenerateSecret default,12
+75,[err] Java heap space,12
+16,istio-proxy info sds Skipping waiting for ingress gateway secret,12
+34,at <*> (PrintStream.java:<NUM>),10
+28,] An unexpected error occurred during error handling. No further error processing will occur.,10
+40,at <*> (OpenListResourceBundle.java:<NUM>),9
+92,at [internal classes],9
+72,at <*> (DateFormatSymbols.java:<NUM>),8
+56,at <*> (ThreadLocal.java:<NUM>),8
+47,at <*> (ResourceBundle.java:<NUM>),8
+55,at <*> (Throwable.java:<NUM>),7
+52,at com/ibm/ws/logging/internal/impl/BaseTraceFormatter.messageLogFormat (BaseTraceFormatter.java:<NUM>),7
+71,at <*> (ParallelListResourceBundle.java:<NUM>),7
+48,at <*> (TimeZoneNameProviderImpl.java:<NUM>),6
+51,at com/ibm/ws/logging/collector/DateFormatHelper.formatTime (DateFormatHelper.java:<NUM>),6
+43,at <*> (LocaleServiceProviderPool.java:<NUM>),6
+93,] <ID>: Exception thrown by application class <*>,5
+98,... <NUM> more,5
+54,[err] Exception in thread <*> <*>,4
+45,at <*> (BurstDateFormat.java:<NUM>),4
+65,at com/ibm/oti/vm/MsgHelp.format (MsgHelp.java:<NUM>),4
+39,at <*> (HashMap.java:<NUM>),4
+23,<ID> Snap dump written to {nothing to snap},4
+86,at <*> (LocaleData.java:<NUM>),4
+95,at sun.reflect.GeneratedMethodAccessor<NUM>.invoke(Unknown Source),4
+62,java/lang/OutOfMemoryError: Java heap space,4
+50,at java/text/DateFormat.format (DateFormat.java:<NUM>),4
+49,at java/util/TimeZone.getDisplayName (TimeZone.java:<NUM>),3
+41,at sun/util/locale/provider/LocaleResources.getTimeZoneNames (LocaleResources.java:<NUM>),3
+97,Caused by: java.lang.OutOfMemoryError: Java heap space,3
+90,java.lang.reflect.InvocationTargetException,3
+57,at <*> (NativeMethod:<NUM>),3
+94,org.apache.cxf.interceptor.Fault: Java heap space,2
+38,Exception in thread <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> java/lang/OutOfMemoryError: Java heap space,2
+21,"<ID> Error in System dump: The core file created by child process with pid = <NUM> was not found. Expected to find core file with name ""/opt/ibm/wlp/output/defaultServer/core.<NUM>""",2
+20,"<ID> /proc/sys/kernel/core_pattern setting ""|/usr/lib/systemd/systemd-coredump %P %u %g %s %t %c %h %e"" specifies that the core dump is to be piped to an external program. Attempting to rename either core or core.<NUM>.",2
+78,at <*> (Util.java:<NUM>),2
+103,[err] Native Method,2
+96,java.lang.OutOfMemoryError: Java heap space,2
+58,at java/lang/Error.<init> (Error.java:<NUM>),2
+46,at java/util/LinkedHashMap.newNode (LinkedHashMap.java:<NUM>),2
+73,at sun/util/locale/provider/DateFormatSymbolsProviderImpl.getInstance (DateFormatSymbolsProviderImpl.java:<NUM>),2
+59,at java/lang/VirtualMachineError.<init> (VirtualMachineError.java:<NUM>),2
+66,at com/ibm/oti/util/Msg.getString (Msg.java:<NUM>),2
+60,at java/lang/OutOfMemoryError.<init> (OutOfMemoryError.java:<NUM>),2
+87,] <ID>: Internal Server Error. <br> Exception Message: [java.lang.NoClassDefFoundError: com.ibm.websphere.servlet.event.ServletErrorEvent (initialization failure)][ERROR ] <ID>: Internal Server Error. <br> Exception Message: <*> <*> <*> <*>,2
+104,[err] <unknown <*>,2
+69,"Exception in thread ""Default <ID>"" java/lang/OutOfMemoryError: Java heap space",2
+63,"Exception in thread ""Inbound <*> Selector.<NUM>"" java/lang/OutOfMemoryError: Java heap space",2
+37,"[err] Exception in thread ""Executor Service Control Timer""",1
+30,"Exception in thread ""Active Thread: Equinox Container: <ID>"" [ERROR ] An unexpected error occurred during error handling. No further error processing will occur.",1
+31,"Exception in thread ""Executor Service Control Timer"" java/lang/OutOfMemoryError: Java heap space",1
+33,at java/io/ByteArrayOutputStream.toString (ByteArrayOutputStream.java:<NUM>),1
+74,"Exception in thread ""Default <ID>"" [ERROR ] <ID>: Internal Server Error. <br> Exception Message: [java.lang.NoClassDefFoundError: com.ibm.websphere.servlet.event.ServletErrorEvent (initialization failure)]",1
+70,at sun/text/resources/en/FormatData_en.getContents (FormatData_en.java:<NUM>),1
+68,at sun/util/resources/TimeZoneNames.getContents (TimeZoneNames.java:<NUM>),1
+67,"Java heap space[WARNING ] Application {http://rest.application/}LibertyRestEndpoint has thrown exception, unwinding now",1
+61,at java/text/FieldPosition.getFieldDelegate (FieldPosition.java:<NUM>),1
+53,"Exception in thread ""Active Thread: Equinox Container: <ID>"" [ERROR ] <ID>: Internal Server Error. <br> Exception Message: [java.lang.NoClassDefFoundError: com.ibm.websphere.servlet.event.ServletErrorEvent (initialization failure)]",1
+77,at com/ibm/ws/collector/manager/buffer/BufferManagerImpl.add (BufferManagerImpl.java:<NUM>),1
+76,at com/ibm/ws/logging/internal/impl/MessageLogHandler.synchronousWrite (MessageLogHandler.java:<NUM>),1
+88,"Exception in thread ""Default <ID>"" [WARNING ] Exception in handleFault on interceptor org.apache.cxf.jaxrs.interceptor.JAXRSDefaultFaultOutInterceptor@<ID>",1
+89,"Exception in thread ""Scheduled Executor-thread-<NUM>"" [ERROR ] An unexpected error occurred during error handling. No further error processing will occur.",1
+85,at java/security/AccessController.doPrivileged (AccessController.java:<NUM>),1
+84,at java/lang/Class.newInstance (Class.java:<NUM>),1
+80,at com/ibm/ws/logging/source/LogSource.publish (LogSource.java:<NUM>),1
+81,"Exception in thread ""Keep-Alive-Timer"" java/lang/OutOfMemoryError: Java heap space",1
+82,"Exception in thread ""Inbound Read Selector.<NUM>"" [WARNING ] Application {http://rest.application/}LibertyRestEndpoint has thrown exception, unwinding now",1
+83,at sun/text/resources/en/FormatData_en_US.<init> (FormatData_en_US.java:<NUM>),1
+79,at java/lang/StringBuilder.<init> (StringBuilder.java:<NUM>),1
+99,org.apache.cxf.interceptor.Fault: java.lang.reflect.InvocationTargetException,1
+101,Caused by: java.lang.reflect.InvocationTargetException,1
+100,Caused by: java.lang.InternalError: java.lang.reflect.InvocationTargetException,1
+102,"[err] Exception in thread ""Shared TCPChannel NonBlocking Accept Thread""",1
+105,[err] Unknown Source,1
+106,"Exception in thread ""Shared TCPChannel NonBlocking Accept Thread"" Exception in thread ""Keep-Alive-Timer"" Exception in thread ""Active Thread: Equinox Container: <ID>"" java/lang/OutOfMemoryError: Java heap space",1
+107,"Exception in thread ""Executor Service Control Timer"" [err] java.lang.OutOfMemoryError",1

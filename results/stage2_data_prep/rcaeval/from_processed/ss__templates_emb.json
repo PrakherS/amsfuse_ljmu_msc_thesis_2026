@@ -1,0 +1,27 @@
+{
+ "model": "distilbert-base-uncased",
+ "frozen": true,
+ "pooling": "mean over tokens",
+ "max_length": 64,
+ "n_templates": 459,
+ "dim": 768,
+ "dtype": "float16",
+ "device": "cpu",
+ "seconds": 47.4,
+ "placeholder_words": {
+  "<\\*>": " value ",
+  "<NUM>": " number ",
+  "<ID>": " id ",
+  "<IP>": " address ",
+  "<UUID>": " id ",
+  "<HEX>": " id ",
+  "<[A-Z]+>": " value "
+ },
+ "examples": {
+  "caller=logging.go:<NUM> method=List tags= order=id pageNum=<NUM> pageSize=<NUM> result=<NUM> err=null <*>": "caller=logging.go: number method=List tags= order=id pageNum= number pageSize= number result= number err=null value",
+  "GET <*> <NUM> <NUM> ms - <*>": "GET value number number ms - value",
+  "Posting Address: {\"number\":\"<NUM>\",\"street\":\"<NUM>\",\"city\":\"<NUM>\",\"postcode\":\"<NUM>\",\"country\":\"<NUM>\",\"userID\":\"<ID>\"}": "Posting Address: {\"number\":\" number \",\"street\":\" number \",\"city\":\" number \",\"postcode\":\" number \",\"country\":\" number \",\"userID\":\" id \"}",
+  "caller=middlewares.go:<NUM> method=PostAddress street=<NUM> number=<NUM> user=<ID> <*>": "caller=middlewares.go: number method=PostAddress street= number number= number user= id value",
+  "POST <*> <NUM> <NUM> ms - <*>": "POST value number number ms - value"
+ }
+}

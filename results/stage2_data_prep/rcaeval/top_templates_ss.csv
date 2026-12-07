@@ -1,0 +1,201 @@
+tpl_id,template,total_count
+15,caller=middlewares.go:<NUM> <*> id=<ID> result=<NUM> <*>,752431
+4,POST <*> <NUM> <NUM> ms - <*>,628651
+16,Received response: <*>,377003
+26,RetryExec: I/O exception (org.newsclub.net.unix.AFUNIXSocketException) caught when processing request to {}->unix://localhost:<NUM>: No such file or directory,371409
+27,RetryExec: Retrying request to {}->unix://localhost:<NUM>,371409
+17,GET Request to: <*>,251348
+6,caller=middlewares.go:<NUM> <*> <*> <*> took=<NUM>ms,244874
+38,caller=logging.go:<NUM> method=Health result=<NUM> <*>,169439
+1,GET <*> <NUM> <NUM> ms - <*>,131418
+0,caller=logging.go:<NUM> method=List tags= order=id pageNum=<NUM> pageSize=<NUM> result=<NUM> err=null <*>,126516
+31,Posting Customer: <*>,125991
+36,set <ID>,125743
+35,Carts merged.,125743
+37,Sent cookies.,125743
+34,Merging carts for customer id: <ID> and session id: <*>,125742
+33,<ID>,125742
+32,{ id: '<ID>' },125742
+2,"Posting Address: {""number"":""<NUM>"",""street"":""<NUM>"",""city"":""<NUM>"",""postcode"":""<NUM>"",""country"":""<NUM>"",""userID"":""<ID>""}",125699
+14,Request received with body: {},125695
+5,"Posting Card: {""longNum"":""<NUM>"",""expires"":""<NUM>"",""ccv"":""<NUM>"",""userID"":""<ID>""}",125687
+7,Attempting to delete cart for user: <ID>,125684
+9,DELETE /cart <NUM> <NUM> ms - -,125680
+8,User cart deleted with status: <NUM>,125679
+10,"Attempting to add to cart: {""id"":""<ID>"",""quantity"":<NUM>}",125678
+19,Posting Order: <*>,125662
+18,"[ undefined, undefined ]",125662
+13,POST to carts: http://carts/carts/<ID>/items body: <*>,125651
+11,caller=logging.go:<NUM> method=Get id=<ID> sock=<ID> err=null <*>,125647
+3,caller=middlewares.go:<NUM> method=PostAddress street=<NUM> number=<NUM> user=<ID> <*>,125561
+20,"OrdersController: Sending payment request: PaymentRequest{address=Address{id=null, number='<NUM>', street='<NUM>', city='<NUM>', country='<NUM>', postcode='<NUM>'}, card=Card{id=null, longNum='<NUM>', expires='<NUM>', ccv='<NUM>'}, customer=Customer{id=null, <*> <*> <*> addresses=[], cards=[]}}",125058
+21,caller=logging.go:<NUM> method=Authorise result=true <*>,123883
+22,"OrdersController: Received payment response: PaymentResponse{authorised=true, message=Payment authorised}",123876
+24,Received shipment task: <ID>,123803
+23,Adding shipment to queue...,123802
+28,DockerSpawner: Exception trying to launch/remove worker container. javax.ws.rs.ProcessingException: org.newsclub.net.unix.AFUNIXSocketException: No such file or directory (socket: /var/run/docker.sock),123802
+25,DockerSpawner: Spawning new container,123802
+29,"Order response: <*> <NUM> Jan <NUM> <NUM>:<NUM>:<NUM> GMT"",""x-envoy-upstream-service-time"":""<NUM>"",""server"":""envoy"",""connection"":""close"",""transfer-encoding"":""chunked""},""request"":{""uri"":{""protocol"":""http:"",""slashes"":true,""auth"":null,""host"":""orders"",""port"":<NUM>,""hostname"":""orders"",""hash"":null,""search"":null,""query"":null,""pathname"":""/orders"",""path"":""/orders"",""href"":""http://orders/orders""},""method"":""POST"",""headers"":{""accept"":""application/json"",""content-type"":""application/json"",""content-length"":<NUM>}}}",123792
+30,Order response: <*>,123792
+63,"{""t"":{""$date"":""<ID>:<NUM>:<NUM>+<NUM>:<NUM>""},""s"":""I"", <*> ""id"":<NUM>, <*> <*>",114495
+46,caller=middlewares.go:<NUM> method=Health result=<NUM> <*>,84847
+41,at <*> ~[na:<NUM>.<NUM>_<NUM>],78940
+52,"{""id"":""<ID>"",""name"":""Cat socks"",""description"":""consequat amet cupidatat minim laborum tempor elit ex consequat in"",""imageUrl"":[""/catalogue/images/catsocks.jpg"",""/catalogue/images/catsocks<NUM>.jpg""],""price"":<NUM>,""count"":<NUM>,""tag"":[""brown"",""green"",""formal""]}",14257
+12,"{""id"":""<ID>"",""name"":""Figueroa"",""description"":""enim officia aliqua excepteur esse deserunt quis aliquip nostrud anim"",""imageUrl"":[""/catalogue/images/WAT.jpg"",""/catalogue/images/WAT<NUM>.jpg""],""price"":<NUM>,""count"":<NUM>,""tag"":[""formal"",""green"",""blue""]}",14100
+55,"{""id"":""<ID>"",""name"":""Nerd leg"",""description"":""For all those leg lovers out there. A perfect example of a swivel chair trained calf. Meticulously trained on a diet of sitting and Pina Coladas. Phwarr..."",""imageUrl"":[""/catalogue/images/bit_of_leg_<NUM>.jpeg"",""/catalogue/images/bit_of_leg_<NUM>.jpeg""],""price"":<NUM>,""count"":<NUM>,""tag"":[""blue"",""skin""]}",14054
+48,"{""id"":""<ID>"",""name"":""Classic"",""description"":""Keep it simple."",""imageUrl"":[""/catalogue/images/classic.jpg"",""/catalogue/images/classic<NUM>.jpg""],""price"":<NUM>,""count"":<NUM>,""tag"":[""brown"",""green""]}",13996
+49,"{""id"":""<ID>"",""name"":""Colourful"",""description"":""proident occaecat irure et excepteur labore minim nisi amet irure"",""imageUrl"":[""/catalogue/images/colourful_socks.jpg"",""/catalogue/images/colourful_socks.jpg""],""price"":<NUM>,""count"":<NUM>,""tag"":[""brown"",""blue""]}",13970
+53,"{""id"":""<ID>"",""name"":""YouTube.sock"",""description"":""We were not paid to sell this sock. It's just a bit geeky."",""imageUrl"":[""/catalogue/images/youtube_<NUM>.jpeg"",""/catalogue/images/youtube_<NUM>.jpeg""],""price"":<NUM>,""count"":<NUM>,""tag"":[""geek"",""formal""]}",13954
+54,"{""id"":""<ID>"",""name"":""Crossed"",""description"":""A mature sock, crossed, with an air of nonchalance."",""imageUrl"":[""/catalogue/images/cross_<NUM>.jpeg"",""/catalogue/images/cross_<NUM>.jpeg""],""price"":<NUM>,""count"":<NUM>,""tag"":[""blue"",""red"",""action"",""formal""]}",13886
+51,"{""id"":""<ID>"",""name"":""SuperSport XL"",""description"":""Ready for action. Engineers: be ready to smash that next bug! Be ready, with these super-action-sport-masterpieces. This particular engineer was chased away from the office with a stick."",""imageUrl"":[""/catalogue/images/puma_<NUM>.jpeg"",""/catalogue/images/puma_<NUM>.jpeg""],""price"":<NUM>,""count"":<NUM>,""tag"":[""sport"",""black"",""formal""]}",13813
+47,"{""id"":""<ID>"",""name"":""Holy"",""description"":""Socks fit for a Messiah. You too can experience walking in water with these special edition beauties. Each hole is lovingly proggled to leave smooth edges. The only sock approved by a higher power."",""imageUrl"":[""/catalogue/images/holy_<NUM>.jpeg"",""/catalogue/images/holy_<NUM>.jpeg""],""price"":<NUM>,""count"":<NUM>,""tag"":[""magic"",""action""]}",13614
+76,at <*> ~[spring-aop-<NUM>.<NUM>.RELEASE.jar!/:<NUM>.<NUM>.RELEASE],13095
+43,at <*> [zipkin-reporter-<NUM>.<NUM>.jar!/:na],9720
+42,at <*> ~[zipkin-sender-urlconnection-<NUM>.<NUM>.jar!/:na],9720
+78,at <*> ~[spring-web-<NUM>.<NUM>.RELEASE.jar!/:<NUM>.<NUM>.RELEASE],8159
+45,at <*> [na:<NUM>.<NUM>_<NUM>],6352
+50,caller=middlewares.go:<NUM> method=Register <*> <*> <*>,6350
+44,at <*> Source) <*>,6241
+40,java.net.UnknownHostException: <*>,4998
+39,AsyncReporter$BoundedAsyncReporter: Dropped <NUM> spans due to UnknownHostException(zipkin),4860
+84,at <*> ~[spring-cloud-sleuth-core-<NUM>.<NUM>.RELEASE.jar!/:<NUM>.<NUM>.RELEASE],2948
+77,at <*> ~[classes!/:<NUM>.<NUM>.RELEASE],2686
+56,"{""t"":{""$date"":""<ID>:<NUM>:<NUM>+<NUM>:<NUM>""},""s"":""I"", ""c"":""STORAGE"", ""id"":<NUM>, <*> message"",""attr"":{""message"":""[<NUM>:<NUM>][<NUM>:<ID>], <*> [WT_VERB_CHECKPOINT_PROGRESS] saving checkpoint snapshot min: <NUM>, snapshot max: <NUM> snapshot count: <NUM>, oldest timestamp: (<NUM>, <NUM>) , meta checkpoint timestamp: (<NUM>, <NUM>) base write gen: <NUM>""}}",2156
+80,at <*> ~[tomcat-embed-core-<NUM>.<NUM>.jar!/:<NUM>.<NUM>],1426
+429,at <*> ~[spring-core-<NUM>.<NUM>.RELEASE.jar!/:<NUM>.<NUM>.RELEASE],1306
+431,[dispatcherServlet]: Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed; nested exception is java.lang.IllegalStateException: Unable to create order due to unspecified IO error.] with root cause,1305
+433,"Order response: {""timestamp"":<HEX>,""status"":<NUM>,""error"":""Internal Server Error"",""exception"":""java.lang.IllegalStateException"",""message"":""Unable to create order due to unspecified IO error."",""path"":""/orders""}",1302
+432,"Order response: {""statusCode"":<NUM>,""body"":{""timestamp"":<HEX>,""status"":<NUM>,""error"":""Internal Server Error"",""exception"":""java.lang.IllegalStateException"",""message"":""Unable to create order due to unspecified IO <*> <NUM> Jan <NUM> <NUM>:<NUM>:<NUM> GMT"",""x-envoy-upstream-service-time"":""<NUM>"",""server"":""envoy"",""connection"":""close"",""transfer-encoding"":""chunked""},""request"":{""uri"":{""protocol"":""http:"",""slashes"":true,""auth"":null,""host"":""orders"",""port"":<NUM>,""hostname"":""orders"",""hash"":null,""search"":null,""query"":null,""pathname"":""/orders"",""path"":""/orders"",""href"":""http://orders/orders""},""method"":""POST"",""headers"":{""accept"":""application/json"",""content-type"":""application/json"",""content-length"":<NUM>}}}",1302
+436,org.springframework.web.client.HttpServerErrorException: <NUM> Service Unavailable,1165
+57,<NUM>:M <NUM> Jan <NUM> <NUM>:<NUM>:<NUM> * <*> <*> <*> <*> <*> <*>,854
+85,at <*> [tomcat-embed-core-<NUM>.<NUM>.jar!/:<NUM>.<NUM>],744
+79,at <*> ~[spring-webmvc-<NUM>.<NUM>.RELEASE.jar!/:<NUM>.<NUM>.RELEASE],558
+139,"Order response: {""statusCode"":<NUM>,""body"":""upstream connect error or disconnect/reset before headers. reset reason: remote connection failure, transport failure reason: delayed connect error: <*> <NUM> Jan <NUM> <NUM>:<NUM>:<NUM> GMT"",""server"":""envoy"",""x-envoy-upstream-service-time"":""<NUM>"",""connection"":""close""},""request"":{""uri"":{""protocol"":""http:"",""slashes"":true,""auth"":null,""host"":""orders"",""port"":<NUM>,""hostname"":""orders"",""hash"":null,""search"":null,""query"":null,""pathname"":""/orders"",""path"":""/orders"",""href"":""http://orders/orders""},""method"":""POST"",""headers"":{""accept"":""application/json"",""content-type"":""application/json"",""content-length"":<NUM>}}}",484
+140,"Order response: ""upstream connect error or disconnect/reset before headers. reset reason: remote connection failure, transport failure reason: delayed connect error: <NUM>",484
+60,<NUM>:M <NUM> Jan <NUM> <NUM>:<NUM>:<NUM> * <*> <*> <*> <*> <*>,428
+58,<NUM>:C <NUM> Jan <NUM> <NUM>:<NUM>:<NUM> * DB saved on disk,427
+59,"<NUM>:C <NUM> Jan <NUM> <NUM>:<NUM>:<NUM> * Fork CoW for RDB: current <NUM> MB, peak <NUM> MB, average <NUM> MB",427
+438,Error with log in: true,243
+437,<NUM>,243
+86,I NETWORK [thread<NUM>] connection accepted from <IP> #<NUM> (<NUM> <*> now open),221
+62,I - [conn<NUM>] end connection <IP> (<NUM> <*> now open),181
+72,at <*> ~[mongodb-driver-core-<NUM>.<NUM>.jar!/:na],173
+64,"connection: Opened connection [connectionId{localValue:<NUM>, serverValue:<NUM>}] to <*>",171
+110,at <*> (events.js:<NUM>:<NUM>),169
+112,npm ERR! <*> <*>,165
+92,npm info <*> <*>,136
+387,"RepositoryRestHandlerMapping: Mapped <*> || application/json || application/*+json;charset=UTF-<NUM>]}"" onto public <*> <*> throws <*>",135
+83,at <*> ~[spring-boot-actuator-<NUM>.<NUM>.RELEASE.jar!/:<NUM>.<NUM>.RELEASE],124
+218,at <*> ~[spring-rabbit-<NUM>.<NUM>.RELEASE.jar!/:na],123
+386,"RepositoryRestHandlerMapping: Mapped <*> || application/json || application/*+json;charset=UTF-<NUM>]}"" onto public <*> <*>",115
+109,at <*> (/usr/src/app/node_modules/request/request.js:<NUM>:<NUM>),99
+396,EndpointHandlerMapping: Mapped <*> || <*> onto <*> <*> <*>,96
+181,<NUM> [Note] Shutting down <*> <*>,88
+132,"caller=server.go:<NUM> err=""circuit breaker 'List' is open",84
+450,caller=middlewares.go:<NUM> method=PostCard card=*****<NUM> user=<ID> took=<NUM>s,68
+115,npm ERR! <*> <*> <*>,66
+116,npm ERR!,66
+82,at org.springframework.boot.web.filter.ApplicationContextHeaderFilter.doFilterInternal(ApplicationContextHeaderFilter.java:<NUM>) ~[spring-boot-<NUM>.<NUM>.RELEASE.jar!/:<NUM>.<NUM>.RELEASE],62
+81,at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:<NUM>) ~[tomcat-embed-websocket-<NUM>.<NUM>.jar!/:<NUM>.<NUM>],62
+74,at <*> ~[spring-data-mongodb-<NUM>.<NUM>.RELEASE.jar!/:na],58
+73,at <*> ~[mongodb-driver-<NUM>.<NUM>.jar!/:na],56
+67,"connection: Closed connection [connectionId{localValue:<NUM>, serverValue:<NUM>}] to <*> because there was a socket exception raised on another connection from this pool.",56
+144,trationDelegate$BeanPostProcessorChecker: Bean <*> of type [class <*> is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying),56
+228,FilterRegistrationBean: Mapping filter: <*> to: [/*],55
+88,java.util.concurrent.TimeoutException: null,53
+90,"Order response: {""timestamp"":<HEX>,""status"":<NUM>,""error"":""Internal Server Error"",""exception"":""java.lang.IllegalStateException"",""message"":""Unable to create order due to timeout from one of the services."",""path"":""/orders""}",53
+87,[dispatcherServlet]: Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed; nested exception is java.lang.IllegalStateException: Unable to create order due to timeout from one of the services.] with root cause,53
+89,"Order response: {""statusCode"":<NUM>,""body"":{""timestamp"":<HEX>,""status"":<NUM>,""error"":""Internal Server Error"",""exception"":""java.lang.IllegalStateException"",""message"":""Unable to create order due to timeout from one of the <*> <NUM> Jan <NUM> <NUM>:<NUM>:<NUM> GMT"",""x-envoy-upstream-service-time"":""<NUM>"",""server"":""envoy"",""connection"":""close"",""transfer-encoding"":""chunked""},""request"":{""uri"":{""protocol"":""http:"",""slashes"":true,""auth"":null,""host"":""orders"",""port"":<NUM>,""hostname"":""orders"",""hash"":null,""search"":null,""query"":null,""pathname"":""/orders"",""path"":""/orders"",""href"":""http://orders/orders""},""method"":""POST"",""headers"":{""accept"":""application/json"",""content-type"":""application/json"",""content-length"":<NUM>}}}",53
+210,at <*> ~[amqp-client-<NUM>.<NUM>.jar!/:na],50
+383,"RepositoryRestHandlerMapping: Mapped ""{[/ || <*> || application/json || application/*+json;charset=UTF-<NUM>]}"" onto public <*> <*>",45
+213,at <*> ~[na:<NUM>.<ID>],40
+61,"{""t"":{""$date"":""<ID>:<NUM>:<NUM>+<NUM>:<NUM>""},""s"":""W"", ""c"":""COMMAND"", ""id"":<NUM>, <*> operation requested. The client driver may require an upgrade in order to ensure compatibility with future server versions. For more details see https://dochub.mongodb.org/core/legacy-opcode-compatibility"",""attr"":{""op"":""query"",""clientInfo"":{""address"":""<IP>""}}}",37
+379,SimpleUrlHandlerMapping: Mapped URL path <*> onto handler of type [class org.springframework.web.servlet.resource.ResourceHttpRequestHandler],36
+103,no healthy upstream,36
+96,App now running in production mode on port <NUM>,34
+94,> node server.js,34
+93,> microservices-demo-front-end@<NUM>.<NUM> start /usr/src/app,34
+95,Using the redis based session manager,34
+91,npm info it worked if it ends with ok,34
+119,npm ERR! not with npm itself.,33
+122,"npm ERR! Or if that isn't available, you can get their info via:",33
+118,"npm ERR! This is most likely a problem with the microservices-demo-front-end package,",33
+108,at Request._callback <*>,33
+121,npm ERR! You can get information on how to open an issue for this project with:,33
+126,npm ERR! /usr/src/app/npm-debug.log,33
+125,npm ERR! Please include the following file with any support request:,33
+105,^,33
+114,npm ERR! microservices-demo-front-end@<NUM>.<NUM> start: `node server.js`,33
+111,npm info microservices-demo-front-end@<NUM>.<NUM> Failed to exec start script,33
+113,"npm ERR! argv ""/usr/local/bin/node"" ""/usr/local/bin/npm"" ""start",33
+124,npm ERR! There is likely additional logging output above.,33
+123,npm ERR! npm owner ls microservices-demo-front-end,33
+117,npm ERR! Failed at the microservices-demo-front-end@<NUM>.<NUM> start script 'node server.js'.,33
+120,npm ERR! Tell the author that this fails on your system:,33
+75,at <*> ~[spring-data-commons-<NUM>.<NUM>.RELEASE.jar!/:na],32
+403,AnnotationMBeanExporter: Bean with name <*> has been autodetected for JMX exposure,32
+404,AnnotationMBeanExporter: Located managed bean <*> registering with JMX server as MBean <*>,32
+104,undefined:<NUM>,31
+107,at Object.parse (native),31
+106,SyntaxError: Unexpected token <*>,31
+388,"RepositoryRestHandlerMapping: Mapped <*> || text/uri-list]}"" onto public <*> <*> throws <*>",30
+384,"RepositoryRestHandlerMapping: Mapped <*> || application/json || application/*+json;charset=UTF-<NUM>]}"" onto public org.springframework.http.ResponseEntity<? extends org.springframework.hateoas.ResourceSupport> <*> throws <*>",30
+320,=INFO REPORT==== <ID>::<NUM>:<NUM>:<NUM> ===,28
+380,ExceptionHandlerExceptionResolver: Detected <*> <*> in <*>,26
+130,"caller=logging.go:<NUM> method=List tags= order=id pageNum=<NUM> pageSize=<NUM> result=<NUM> err=""database connection error"" <*>",24
+131,"caller=server.go:<NUM> err=""database connection error",24
+219,at <*> [spring-rabbit-<NUM>.<NUM>.RELEASE.jar!/:na],24
+97,caller=main.go:<NUM> exit=terminated,22
+127,caller=main.go:<NUM> transport=HTTP port=<NUM>,22
+394,BasePathAwareHandlerMapping: Mapped <*> onto public <*> <*>,21
+421,at <*> ~[httpclient-<NUM>.<NUM>.jar!/:<NUM>.<NUM>],18
+375,RequestMappingHandlerMapping: Mapped <*> onto public <*> <*>,17
+68,"cluster: No server chosen by <*> from cluster description ClusterDescription{type=UNKNOWN, connectionMode=SINGLE, <*> type=UNKNOWN, state=CONNECTING}]}. Waiting for <NUM> ms before timing out",17
+211,at <*> [na:<NUM>.<ID>],17
+198,I CONTROL <*> <*> <*>,15
+390,"RepositoryRestHandlerMapping: Mapped ""{[/{repository}/search/{search}],methods=[GET],produces=[application/x-spring-data-compact+json]}"" onto public org.springframework.hateoas.ResourceSupport org.springframework.data.rest.webmvc.RepositorySearchController.executeSearchCompact(org.springframework.data.rest.webmvc.RootResourceInformation,org.springframework.util.MultiValueMap<java.lang.String, java.lang.Object>,java.lang.String,java.lang.String,org.springframework.data.rest.webmvc.support.DefaultedPageable,org.springframework.data.domain.Sort,org.springframework.data.rest.webmvc.PersistentEntityResourceAssembler)",15
+214,... <NUM> common frames omitted,15
+389,"RepositoryRestHandlerMapping: Mapped ""{[/{repository}/{id}/{property}],methods=[PATCH || PUT || POST],consumes=[application/json || application/x-spring-data-compact+json || text/uri-list],produces=[application/hal+json || application/json || application/*+json;charset=UTF-<NUM>]}"" onto public org.springframework.http.ResponseEntity<? extends org.springframework.hateoas.ResourceSupport> org.springframework.data.rest.webmvc.RepositoryPropertyReferenceController.createPropertyReference(org.springframework.data.rest.webmvc.RootResourceInformation,org.springframework.http.HttpMethod,org.springframework.hateoas.Resources<java.lang.Object>,java.io.Serializable,java.lang.String) throws java.lang.Exception",15
+391,"RepositoryRestHandlerMapping: Mapped ""{[/{repository}/search/{search}],methods=[GET],produces=[application/hal+json || application/json || application/*+json;charset=UTF-<NUM>]}"" onto public org.springframework.http.ResponseEntity<java.lang.Object> org.springframework.data.rest.webmvc.RepositorySearchController.executeSearch(org.springframework.data.rest.webmvc.RootResourceInformation,org.springframework.util.MultiValueMap<java.lang.String, java.lang.Object>,java.lang.String,org.springframework.data.rest.webmvc.support.DefaultedPageable,org.springframework.data.domain.Sort,org.springframework.data.rest.webmvc.PersistentEntityResourceAssembler)",15
+164,"{""t"":{""$date"":""<ID>:<NUM>:<NUM>+<NUM>:<NUM>""},""s"":""I"", <*> ""id"":<NUM>, ""ctx"":""SignalHandler"",""msg"":""Shutting down <*> <*>",15
+385,"RepositoryRestHandlerMapping: Mapped ""{[/{repository}/{id}],methods=[GET],produces=[application/hal+json || application/json || application/*+json;charset=UTF-<NUM>]}"" onto public org.springframework.http.ResponseEntity<org.springframework.hateoas.Resource<?>> org.springframework.data.rest.webmvc.RepositoryEntityController.getItemResource(org.springframework.data.rest.webmvc.RootResourceInformation,java.io.Serializable,org.springframework.data.rest.webmvc.PersistentEntityResourceAssembler,org.springframework.util.MultiValueMap<java.lang.String, java.lang.String>) throws org.springframework.web.HttpRequestMethodNotSupportedException",15
+223,TomcatEmbeddedServletContainer: Tomcat <*> <*> port(s): <NUM> (http),14
+392,BasePathAwareHandlerMapping: Mapped <*> onto <*> <*>,14
+439,"Received response: ""no healthy upstream",14
+154,DefaultListableBeanFactory: Overriding bean definition for bean <*> with a different definition: replacing [Root bean: class [null]; scope=; abstract=false; lazyInit=false; autowireMode=<NUM>; dependencyCheck=<NUM>; autowireCandidate=true; primary=false; <*> <*> initMethodName=null; destroyMethodName=(inferred); defined in class path resource <*> with [Root bean: class [null]; scope=; abstract=false; lazyInit=false; autowireMode=<NUM>; dependencyCheck=<NUM>; autowireCandidate=true; primary=false; <*> <*> initMethodName=null; destroyMethodName=(inferred); defined in class path resource <*>,13
+420,at <*> ~[docker-java-<NUM>.<NUM>.jar!/:na],13
+229,ServletRegistrationBean: Mapping servlet: <*> to <*>,13
+226,[/]: Initializing Spring <*> <*>,13
+376,RequestMappingHandlerMapping: Mapped <*> onto public <*> <*> <*>,12
+398,EndpointHandlerMapping: Mapped <*> onto public <*> <*> <*>,12
+69,"cluster: Monitor thread successfully connected to server with description <*> type=STANDALONE, state=CONNECTED, ok=true, version=ServerVersion{versionList=[<NUM>, <NUM>, <NUM>]}, minWireVersion=<NUM>, maxWireVersion=<NUM>, maxDocumentSize=<NUM>, roundTripTimeNanos=<NUM>}",12
+443,"I COMMAND [conn<NUM>] command users.$cmd command: update { update: ""cards"", updates: [ { q: { _id: ObjectId('<ID>') }, u: { longNum: ""<NUM>"", expires: ""<NUM>"", ccv: ""<NUM>"", _id: ObjectId('<ID>') }, upsert: true } ], writeConcern: { getLastError: <NUM> }, ordered: true } numYields:<NUM> reslen:<NUM> locks:{ Global: { acquireCount: { r: <NUM>, w: <NUM> } }, Database: { acquireCount: { w: <NUM> } }, Collection: { acquireCount: { w: <NUM> } } } protocol:op_query <NUM>ms",12
+261,<NUM> [Warning] <*> entry <*> <*> ignored in --skip-name-resolve mode.,12
+212,Caused by: <*> <*>,12
+442,"I WRITE [conn<NUM>] update users.cards query: { _id: ObjectId('<ID>') } planSummary: IDHACK update: { longNum: ""<NUM>"", expires: ""<NUM>"", ccv: ""<NUM>"", _id: ObjectId('<ID>') } keysExamined:<NUM> docsExamined:<NUM> nMatched:<NUM> nModified:<NUM> upsert:<NUM> keysInserted:<NUM> numYields:<NUM> locks:{ Global: { acquireCount: { r: <NUM>, w: <NUM> } }, Database: { acquireCount: { w: <NUM> } }, Collection: { acquireCount: { w: <NUM> } } } <NUM>ms",12
+156,DefaultLifecycleProcessor: <*> beans in phase <*>,12
+445,"I COMMAND [conn<NUM>] command users.$cmd command: update { update: ""addresses"", updates: [ { q: { _id: ObjectId('<ID>') }, u: { street: ""<NUM>"", number: ""<NUM>"", country: ""<NUM>"", city: ""<NUM>"", postcode: ""<NUM>"", links: {}, _id: ObjectId('<ID>') }, upsert: true } ], writeConcern: { getLastError: <NUM> }, ordered: true } numYields:<NUM> reslen:<NUM> locks:{ Global: { acquireCount: { r: <NUM>, w: <NUM> } }, Database: { acquireCount: { w: <NUM> } }, Collection: { acquireCount: { w: <NUM> } } } protocol:op_query <NUM>ms",11
+141,"Order response: {""statusCode"":<NUM>,""body"":""no healthy upstream"",""headers"":{""content-length"":""<NUM>"",""content-type"":""text/plain"",""date"":""Sun, <NUM> Jan <NUM> <NUM>:<NUM>:<NUM> GMT"",""server"":""envoy"",""connection"":""close""},""request"":{""uri"":{""protocol"":""http:"",""slashes"":true,""auth"":null,""host"":""orders"",""port"":<NUM>,""hostname"":""orders"",""hash"":null,""search"":null,""query"":null,""pathname"":""/orders"",""path"":""/orders"",""href"":""http://orders/orders""},""method"":""POST"",""headers"":{""accept"":""application/json"",""content-type"":""application/json"",""content-length"":<NUM>}}}",11
+142,"Order response: ""no healthy upstream",11
+217,org.springframework.amqp.AmqpIOException: java.net.UnknownHostException: rabbitmq,11
+444,"I WRITE [conn<NUM>] update users.addresses query: { _id: ObjectId('<ID>') } planSummary: IDHACK update: { street: ""<NUM>"", number: ""<NUM>"", country: ""<NUM>"", city: ""<NUM>"", postcode: ""<NUM>"", links: {}, _id: ObjectId('<ID>') } keysExamined:<NUM> docsExamined:<NUM> nMatched:<NUM> nModified:<NUM> upsert:<NUM> keysInserted:<NUM> numYields:<NUM> locks:{ Global: { acquireCount: { r: <NUM>, w: <NUM> } }, Database: { acquireCount: { w: <NUM> } }, Collection: { acquireCount: { w: <NUM> } } } <NUM>ms",11
+422,at <*> ~[jersey-client-<NUM>.jar!/:na],10
+185,<NUM> [Note] InnoDB: <*> <*> <*> <*>,10
+128,"upstream connect error or disconnect/reset before headers. reset reason: remote connection failure, transport failure reason: delayed connect error: <NUM>",10
+66,"connection: Closed connection [connectionId{localValue:<NUM>, serverValue:<NUM>}] to <*> because there was a socket exception raised by this connection.",9
+65,"connection: Got socket exception on connection [connectionId{localValue:<NUM>, serverValue:<NUM>}] to <*> All connections to <*> will be closed.",9
+70,[dispatcherServlet]: Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed; nested exception is org.springframework.data.mongodb.UncategorizedMongoDbException: Prematurely reached end of stream; nested exception is com.mongodb.MongoSocketReadException: Prematurely reached end of stream] with root cause,9
+71,com.mongodb.MongoSocketReadException: Prematurely reached end of stream,9
+452,"caller=server.go:<NUM> err=""read tcp <IP>-><IP>: i/o timeout",9
+99,"images: ""./images/",8
+423,at <*> ~[jersey-common-<NUM>.jar!/:na],8
+100,"Abs(images): ""/images"" (<nil>)",8
+399,EndpointHandlerMapping: Mapped <*> onto public java.lang.Object <*>,8
+101,"Getwd: ""/"" (<nil>)",8
+133,"caller=logging.go:<NUM> method=Get id=<ID> sock= err=""not found"" took=<NUM>s",8
+102,"ls: [""images/WAT.jpg"" ""images/WAT<NUM>.jpg"" ""images/bit_of_leg_<NUM>.jpeg"" ""images/bit_of_leg_<NUM>.jpeg"" ""images/catsocks.jpg"" ""images/catsocks<NUM>.jpg"" ""images/classic.jpg"" ""images/classic<NUM>.jpg"" ""images/colourful_socks.jpg"" ""images/cross_<NUM>.jpeg"" ""images/cross_<NUM>.jpeg"" ""images/holy_<NUM>.jpeg"" ""images/holy_<NUM>.jpeg"" ""images/holy_<NUM>.jpeg"" ""images/puma_<NUM>.jpeg"" ""images/puma_<NUM>.jpeg"" ""images/rugby_socks.jpg"" ""images/sock.jpeg"" ""images/weave<NUM>.jpg"" ""images/weave<NUM>.jpg"" ""images/weave<NUM>.jpg"" ""images/weave<NUM>.jpg"" ""images/weave<NUM>.jpg"" ""images/weave<NUM>.jpg"" ""images/weave<NUM>.jpg"" ""images/weave<NUM>.jpg"" ""images/weave<NUM>.jpg"" ""images/weave<NUM>.jpg"" ""images/youtube_<NUM>.jpeg"" ""images/youtube_<NUM>.jpeg""]",8
+134,"caller=server.go:<NUM> err=""not found",8
+224,StandardService: Starting service Tomcat,7
+135,"{""error"":""Do: not found"",""status_code"":<NUM>,""status_text"":""Internal Server Error""}",7
+395,"BasePathAwareHandlerMapping: Mapped ""{[/ || ],methods=[GET],produces=[text/html]}"" onto public org.springframework.web.servlet.View org.springframework.data.rest.webmvc.halbrowser.HalBrowser.index(javax.servlet.http.HttpServletRequest)",7
+393,"BasePathAwareHandlerMapping: Mapped ""{[/profile/{repository}],methods=[GET],produces=[application/alps+json || */*]}"" onto org.springframework.http.HttpEntity<org.springframework.data.rest.webmvc.RootResourceInformation> org.springframework.data.rest.webmvc.alps.AlpsController.descriptor(org.springframework.data.rest.webmvc.RootResourceInformation)",7

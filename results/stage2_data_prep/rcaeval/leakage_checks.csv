@@ -1,0 +1,37 @@
+system,split,check,value,expected
+ob,0,"cases shared between train, val, test",0.0,0
+ob,0,"time-only control AUC (window start, test cases)",1.0,close to 1: time must never be a model input
+ob,1,"cases shared between train, val, test",0.0,0
+ob,1,"time-only control AUC (window start, test cases)",1.0,close to 1: time must never be a model input
+ob,2,"cases shared between train, val, test",0.0,0
+ob,2,"time-only control AUC (window start, test cases)",1.0,close to 1: time must never be a model input
+ob,3,"cases shared between train, val, test",0.0,0
+ob,3,"time-only control AUC (window start, test cases)",1.0,close to 1: time must never be a model input
+ob,4,"cases shared between train, val, test",0.0,0
+ob,4,"time-only control AUC (window start, test cases)",1.0,close to 1: time must never be a model input
+ob,-,windows inside the scaling baseline (first 300 s),0.0,0
+ob,-,cases with fault inside the scaling baseline,0.0,0
+ss,0,"cases shared between train, val, test",0.0,0
+ss,0,"time-only control AUC (window start, test cases)",1.0,close to 1: time must never be a model input
+ss,1,"cases shared between train, val, test",0.0,0
+ss,1,"time-only control AUC (window start, test cases)",1.0,close to 1: time must never be a model input
+ss,2,"cases shared between train, val, test",0.0,0
+ss,2,"time-only control AUC (window start, test cases)",1.0,close to 1: time must never be a model input
+ss,3,"cases shared between train, val, test",0.0,0
+ss,3,"time-only control AUC (window start, test cases)",1.0,close to 1: time must never be a model input
+ss,4,"cases shared between train, val, test",0.0,0
+ss,4,"time-only control AUC (window start, test cases)",1.0,close to 1: time must never be a model input
+ss,-,windows inside the scaling baseline (first 300 s),0.0,0
+ss,-,cases with fault inside the scaling baseline,0.0,0
+tt,0,"cases shared between train, val, test",0.0,0
+tt,0,"time-only control AUC (window start, test cases)",1.0,close to 1: time must never be a model input
+tt,1,"cases shared between train, val, test",0.0,0
+tt,1,"time-only control AUC (window start, test cases)",1.0,close to 1: time must never be a model input
+tt,2,"cases shared between train, val, test",0.0,0
+tt,2,"time-only control AUC (window start, test cases)",1.0,close to 1: time must never be a model input
+tt,3,"cases shared between train, val, test",0.0,0
+tt,3,"time-only control AUC (window start, test cases)",1.0,close to 1: time must never be a model input
+tt,4,"cases shared between train, val, test",0.0,0
+tt,4,"time-only control AUC (window start, test cases)",1.0,close to 1: time must never be a model input
+tt,-,windows inside the scaling baseline (first 300 s),0.0,0
+tt,-,cases with fault inside the scaling baseline,0.0,0

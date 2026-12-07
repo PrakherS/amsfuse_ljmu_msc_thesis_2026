@@ -1,0 +1,27 @@
+{
+ "model": "distilbert-base-uncased",
+ "frozen": true,
+ "pooling": "mean over tokens",
+ "max_length": 64,
+ "n_templates": 3590,
+ "dim": 768,
+ "dtype": "float16",
+ "device": "cpu",
+ "seconds": 401.7,
+ "placeholder_words": {
+  "<\\*>": " value ",
+  "<NUM>": " number ",
+  "<ID>": " id ",
+  "<IP>": " address ",
+  "<UUID>": " id ",
+  "<HEX>": " id ",
+  "<[A-Z]+>": " value "
+ },
+ "examples": {
+  "TokenServiceImpl: LOGIN USER <*> __ <NUM> __ null": "TokenServiceImpl: LOGIN USER value __ number __ null",
+  "UserDetailsServiceImpl: UsernamePasswordAuthenticationToken username <*>": "UserDetailsServiceImpl: UsernamePasswordAuthenticationToken username value",
+  "TokenServiceImpl: <*> TOKEN": "TokenServiceImpl: value TOKEN",
+  "TokenServiceImpl: <ID> USER ID": "TokenServiceImpl: id USER ID",
+  "<IP> - - <*> <*> HTTP/<NUM>\" <NUM> <NUM> <*> \"Mozilla/<NUM> (Macintosh; Intel Mac OS X <NUM>_<NUM>_<NUM>) AppleWebKit/<NUM> (KHTML, like Gecko) Chrome/<NUM>.<NUM> Safari/<NUM>": "address - - value value HTTP/ number \" number number value \"Mozilla/ number (Macintosh; Intel Mac OS X number _ number _ number ) AppleWebKit/ number (KHTML, like Gecko) Chrome/ number . number Safari/ number"
+ }
+}

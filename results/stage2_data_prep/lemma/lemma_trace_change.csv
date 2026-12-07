@@ -1,0 +1,17 @@
+svc,after,spans,p90_median,errors
+details-v1,False,323474,31325.800000000007,0
+details-v1,True,999453,42874.2,0
+istio-ingressgateway,False,345004,71944.5,0
+istio-ingressgateway,True,1066196,2735965.3000000003,0
+productpage-v1,False,991951,50531.4,0
+productpage-v1,True,3189984,3001794.0,175740
+ratings-v1,False,107726,1554.0,0
+ratings-v1,True,239042,2187.5,0
+ratings-v2,False,107754,15409.0,0
+ratings-v2,True,238887,20165.4,0
+reviews-v1,False,107993,1643.9,0
+reviews-v1,True,471021,2356.4000000000005,83
+reviews-v2,False,215552,17039.550000000003,0
+reviews-v2,True,663669,992150.0,185932
+reviews-v3,False,215408,18408.0,0
+reviews-v3,True,661827,991813.0,183914

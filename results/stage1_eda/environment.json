@@ -1,0 +1,15 @@
+{
+  "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "cpu_count": 2,
+  "ram_gb": 13.6,
+  "disk_free_gb": 112.5,
+  "torch": "2.14.1+cpu",
+  "cuda_available": false,
+  "ver_pandas": "2.2.3",
+  "ver_numpy": "2.4.6",
+  "ver_pyarrow": "23.0.1",
+  "ver_matplotlib": "3.10.0",
+  "ver_huggingface_hub": "1.33.0",
+  "ver_RCAEval": "not installed"
+}

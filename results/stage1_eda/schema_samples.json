@@ -1,0 +1,159 @@
+{
+  "metrics": {
+    "columns_sample": [
+      "time",
+      "adservice_cpu",
+      "cartservice_cpu",
+      "checkoutservice_cpu",
+      "currencyservice_cpu",
+      "emailservice_cpu",
+      "frontend_cpu",
+      "paymentservice_cpu",
+      "productcatalogservice_cpu",
+      "recommendationservice_cpu",
+      "redis_cpu",
+      "shippingservice_cpu",
+      "adservice_mem",
+      "cartservice_mem",
+      "checkoutservice_mem",
+      "currencyservice_mem",
+      "emailservice_mem",
+      "frontend_mem",
+      "paymentservice_mem",
+      "productcatalogservice_mem",
+      "recommendationservice_mem",
+      "redis_mem",
+      "shippingservice_mem",
+      "adservice_diskio",
+      "emailservice_diskio",
+      "recommendationservice_diskio",
+      "redis_diskio",
+      "adservice_socket",
+      "cartservice_socket",
+      "checkoutservice_socket",
+      "currencyservice_socket",
+      "emailservice_socket",
+      "frontend_socket",
+      "paymentservice_socket",
+      "productcatalogservice_socket",
+      "recommendationservice_socket",
+      "redis_socket",
+      "shippingservice_socket",
+      "adservice_workload",
+      "cartservice_workload"
+    ],
+    "n_columns": 73,
+    "head": [
+      {
+        "time": "1705353846",
+        "adservice_cpu": "0.6850227764229574",
+        "cartservice_cpu": "2.2164666881077237",
+        "checkoutservice_cpu": "0.21588648332356936",
+        "currencyservice_cpu": "19.035876339299435",
+        "emailservice_cpu": "0.27916613863895584",
+        "frontend_cpu": "6.724488551480164",
+        "paymentservice_cpu": "0.5293104495747364"
+      },
+      {
+        "time": "1705353847",
+        "adservice_cpu": "0.6850227764229574",
+        "cartservice_cpu": "2.2164666881077237",
+        "checkoutservice_cpu": "0.3800579762659633",
+        "currencyservice_cpu": "19.035876339299435",
+        "emailservice_cpu": "0.27916613863895584",
+        "frontend_cpu": "6.724488551480164",
+        "paymentservice_cpu": "0.5293104495747364"
+      },
+      {
+        "time": "1705353848",
+        "adservice_cpu": "0.5827070134000064",
+        "cartservice_cpu": "2.2164666881077237",
+        "checkoutservice_cpu": "0.3800579762659633",
+        "currencyservice_cpu": "19.035876339299435",
+        "emailservice_cpu": "0.27916613863895584",
+        "frontend_cpu": "6.724488551480164",
+        "paymentservice_cpu": "0.5293104495747364"
+      }
+    ]
+  },
+  "logs": {
+    "columns": [
+      "timestamp",
+      "container_name",
+      "message"
+    ],
+    "head": [
+      {
+        "timestamp": "1705353846",
+        "container_name": "currencyservice",
+        "message": "conversion request successful"
+      },
+      {
+        "timestamp": "1705353846",
+        "container_name": "currencyservice",
+        "message": "conversion request successful"
+      },
+      {
+        "timestamp": "1705353846",
+        "container_name": "frontend",
+        "message": "request started"
+      }
+    ]
+  },
+  "traces": {
+    "columns": [
+      "time",
+      "traceID",
+      "spanID",
+      "serviceName",
+      "methodName",
+      "operationName",
+      "parentSpanID",
+      "startTimeMillis",
+      "startTime",
+      "duration",
+      "statusCode"
+    ],
+    "head": [
+      {
+        "time": "21:24",
+        "traceID": "46d5d1e1fc25a09db4a81d4d105cee3d",
+        "spanID": "de79080386c4c5c3",
+        "serviceName": "currencyservice",
+        "methodName": "Convert",
+        "operationName": "grpc.hipstershop.CurrencyService/Convert",
+        "parentSpanID": "433c41ba31b519dd",
+        "startTimeMillis": "1705353846065",
+        "startTime": "1705353846065999",
+        "duration": "186",
+        "statusCode": "0"
+      },
+      {
+        "time": "21:24",
+        "traceID": "46d5d1e1fc25a09db4a81d4d105cee3d",
+        "spanID": "433c41ba31b519dd",
+        "serviceName": "frontendservice",
+        "methodName": "Convert",
+        "operationName": "hipstershop.CurrencyService/Convert",
+        "parentSpanID": "6de46372468bc931",
+        "startTimeMillis": "1705353846065",
+        "startTime": "1705353846065431",
+        "duration": "4133",
+        "statusCode": "0"
+      },
+      {
+        "time": "21:24",
+        "traceID": "46d5d1e1fc25a09db4a81d4d105cee3d",
+        "spanID": "28de2c1a557175ec",
+        "serviceName": "frontendservice",
+        "methodName": "Convert",
+        "operationName": "hipstershop.CurrencyService/Convert",
+        "parentSpanID": "6de46372468bc931",
+        "startTimeMillis": "1705353846069",
+        "startTime": "1705353846069657",
+        "duration": "3587",
+        "statusCode": "0"
+      }
+    ]
+  }
+}

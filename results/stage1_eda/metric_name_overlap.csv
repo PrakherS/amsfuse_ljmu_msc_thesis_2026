@@ -1,0 +1,10 @@
+system_a,system_b,jaccard,size_a,size_b,shared
+ob,ob,1.0,8,8,8
+ob,ss,1.0,8,8,8
+ob,tt,1.0,8,8,8
+ss,ob,1.0,8,8,8
+ss,ss,1.0,8,8,8
+ss,tt,1.0,8,8,8
+tt,ob,1.0,8,8,8
+tt,ss,1.0,8,8,8
+tt,tt,1.0,8,8,8

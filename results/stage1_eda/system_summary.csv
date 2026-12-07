@@ -1,0 +1,4 @@
+system,case_count,n_metrics_min,n_metrics_max,metric_interval_s_median,metric_missing_frac_mean,duration_s_median,pre_inject_s_median,post_inject_s_median,logs_present_mean,log_lines_sum,traces_present_mean,trace_spans_sum,trace_services_median
+ob,90,69,77,1.0,0.0038806211437023724,1440.0,720.0,720.0,1.0,15053223.0,1.0,34461235.0,7.0
+ss,90,74,82,1.0,0.00862488184847436,1440.0,720.0,720.0,1.0,7566220.0,0.0,0.0,
+tt,90,340,376,1.0,0.005105977974830326,1440.0,720.0,720.0,0.9888888888888889,21012021.0,1.0,67345051.0,27.0

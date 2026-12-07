@@ -1,0 +1,91 @@
+system,rank,template,count_in_sample,share,distinct_templates_in_sample
+ob,1,conversion request successful,404617,0.22478722222222222,17269
+ob,2,request started,196571,0.10920611111111111,17269
+ob,3,request complete,196550,0.10919444444444444,17269
+ob,4,GetCartAsync called with userId=<UUID>,158501,0.08805611111111111,17269
+ob,5,Getting supported currencies...,151011,0.083895,17269
+ob,6,serving product page,89642,0.04980111111111111,17269
+ob,7,[GetQuote] received request,48034,0.026685555555555556,17269
+ob,8,[GetQuote] completed request,48028,0.026682222222222222,17269
+ob,9,view user cart,41887,0.023270555555555555,17269
+ob,10,received ad request (context_words=[kitchen]),29357,0.016309444444444446,17269
+ob,11,env platform is either empty or invalid,20798,0.011554444444444445,17269
+ob,12,adding to cart,20765,0.011536111111111112,17269
+ob,13,home,20666,0.01148111111111111,17269
+ob,14,"Detected Google metadata server: [<IP>], setting ENV_PLATFORM to GCP.",20636,0.011464444444444444,17269
+ob,15,received ad request (context_words=[]),20622,0.011456666666666667,17269
+ob,16,ENV_PLATFORM is: gcp,20571,0.011428333333333334,17269
+ob,17,received ad request (context_words=[accessories]),19943,0.011079444444444444,17269
+ob,18,setting currency,13661,0.007589444444444445,17269
+ob,19,"received ad request (context_words=[hair, beauty])",10044,0.00558,17269
+ob,20,"received ad request (context_words=[decor, home])",9919,0.005510555555555556,17269
+ob,21,received ad request (context_words=[footwear]),9912,0.005506666666666667,17269
+ob,22,"received ad request (context_words=[clothing, tops])",9802,0.005445555555555556,17269
+ob,23,order placed,6948,0.00386,17269
+ob,24,EmptyCartAsync called with userId=<UUID>,6925,0.0038472222222222224,17269
+ob,25,payment went through (transaction_id: <UUID>),6892,0.003828888888888889,17269
+ob,26,"order confirmation email sent to ""someone@example.com",6887,0.0038261111111111113,17269
+ob,27,[ShipOrder] completed request,6873,0.0038183333333333333,17269
+ob,28,A request to send order confirmation email to someone@example.com has been received.,6763,0.003757222222222222,17269
+ob,29,placing order,6753,0.0037516666666666666,17269
+ob,30,[ShipOrder] received request,6748,0.003748888888888889,17269
+ss,1,ts=<NUM>-<NUM>-<NUM>T<NUM>:<NUM>:<NUM>Z caller=middlewares.go:<NUM> method=GetUsers id=<HEX> result=<NUM> took=<NUM>ms,104043,0.05780166666666667,201958
+ss,2,<NUM>-<NUM>-<NUM> <NUM>:<NUM>:<NUM> INFO <NUM> --- [ool-<NUM>-thread-<NUM>] o.apache.http.impl.execchain.RetryExec : Retrying request to {}->unix://localhost:<NUM>,73866,0.041036666666666666,201958
+ss,3,<NUM>-<NUM>-<NUM> <NUM>:<NUM>:<NUM> INFO <NUM> --- [ool-<NUM>-thread-<NUM>] o.apache.http.impl.execchain.RetryExec : I/O exception (org.newsclub.net.unix.AFUNIXSocketException) caught when processing request to {}->unix://localhost:<NUM>: No such file or directory,73444,0.04080222222222222,201958
+ss,4,ts=<NUM>-<NUM>-<NUM>T<NUM>:<NUM>:<NUM>Z caller=logging.go:<NUM> method=Health result=<NUM> took=<NUM>µs,41318,0.022954444444444444,201958
+ss,5,GET /catalogue <NUM> <NUM> ms - -,32408,0.018004444444444444,201958
+ss,6,{ id: '<HEX>' },30744,0.01708,201958
+ss,7,DELETE /cart <NUM> <NUM> ms - -,30717,0.017065,201958
+ss,8,ts=<NUM>-<NUM>-<NUM>T<NUM>:<NUM>:<NUM>Z caller=logging.go:<NUM> method=List tags= order=id pageNum=<NUM> pageSize=<NUM> result=<NUM> err=null took=<NUM>ms,30635,0.017019444444444445,201958
+ss,9,Carts merged.,30620,0.017011111111111112,201958
+ss,10,POST /cards <NUM> <NUM> ms - -,30615,0.017008333333333334,201958
+ss,11,"Posting Address: {""number"":""<NUM>"",""street"":""<NUM>"",""city"":""<NUM>"",""postcode"":""<NUM>"",""country"":""<NUM>"",""userID"":""<HEX>""}",30615,0.017008333333333334,201958
+ss,12,POST /addresses <NUM> <NUM> ms - -,30603,0.01700166666666667,201958
+ss,13,<HEX>,30597,0.016998333333333334,201958
+ss,14,ts=<NUM>-<NUM>-<NUM>T<NUM>:<NUM>:<NUM>Z caller=middlewares.go:<NUM> method=PostCard card=*****<NUM> user=<HEX> took=<NUM>ms,30582,0.01699,201958
+ss,15,"Received response: ""{\""_embedded\"":{\""card\"":[{\""longNum\"":\""<NUM>\"",\""expires\"":\""<NUM>\"",\""ccv\"":\""<NUM>\"",\""id\"":\""<HEX>\"",\""_links\"":{\""card\"":{\""href\"":\""http://user/cards/<HEX>\""},\""self\"":{\""href\"":\""http://user/cards/<HEX>\""}}}]}}\n",30573,0.016985,201958
+ss,16,"[ undefined, undefined ]",30540,0.016966666666666668,201958
+ss,17,"Posting Card: {""longNum"":""<NUM>"",""expires"":""<NUM>"",""ccv"":""<NUM>"",""userID"":""<HEX>""}",30463,0.016923888888888888,201958
+ss,18,POST /register <NUM> <NUM> ms - <NUM>,30438,0.01691,201958
+ss,19,Attempting to delete cart for user: <HEX>,30412,0.016895555555555556,201958
+ss,20,"Received response: ""{\""_embedded\"":{\""address\"":[{\""street\"":\""<NUM>\"",\""number\"":\""<NUM>\"",\""country\"":\""<NUM>\"",\""city\"":\""<NUM>\"",\""postcode\"":\""<NUM>\"",\""id\"":\""<HEX>\"",\""_links\"":{\""address\"":{\""href\"":\""http://user/addresses/<HEX>\""},\""self\"":{\""href\"":\""http://user/addresses/<HEX>\""}}}]}}\n",30402,0.01689,201958
+ss,21,POST /cart <NUM> <NUM> ms - -,30374,0.016874444444444445,201958
+ss,22,Sent cookies.,30364,0.016868888888888888,201958
+ss,23,POST /orders <NUM> <NUM> ms - -,30351,0.016861666666666667,201958
+ss,24,GET Request to: http://user/customers/<HEX>/cards,30333,0.016851666666666668,201958
+ss,25,Request received with body: {},30299,0.016832777777777776,201958
+ss,26,GET Request to: http://user/customers/<HEX>/addresses,30249,0.016805,201958
+ss,27,"Posting Order: {""customer"":""http://user/customers/<HEX>"",""address"":""http://user/addresses/<HEX>"",""card"":""http://user/cards/<HEX>"",""items"":""http://carts/carts/<HEX>/items""}",30244,0.016802222222222222,201958
+ss,28,User cart deleted with status: <NUM>,30244,0.016802222222222222,201958
+ss,29,Received shipment task: <HEX>,30186,0.01677,201958
+ss,30,ts=<NUM>-<NUM>-<NUM>T<NUM>:<NUM>:<NUM>Z caller=middlewares.go:<NUM> method=PostAddress street=<NUM> number=<NUM> user=<HEX> took=<NUM>ms,30172,0.016762222222222223,201958
+tt,1,<NUM>-<NUM>-<NUM> <NUM>:<NUM>:<NUM> INFO <NUM> --- [io-<NUM>-exec-<NUM>] route.controller.RouteController : Route id: <UUID>,127245,0.07148595505617977,27792
+tt,2,<NUM>-<NUM>-<NUM> <NUM>:<NUM>:<NUM> INFO <NUM> --- [o-<NUM>-exec-<NUM>] travel<NUM>.service.Travel<NUM>ServiceImpl : [Travel Other Service][Get Route By Id] Success.,59946,0.03367752808988764,27792
+tt,3,<NUM>-<NUM>-<NUM> <NUM>:<NUM>:<NUM> INFO <NUM> --- [o-<NUM>-exec-<NUM>] travel<NUM>.service.Travel<NUM>ServiceImpl : [Travel Service][Get Route By Id] Route ID：<UUID>,59495,0.03342415730337079,27792
+tt,4,<NUM>-<NUM>-<NUM> <NUM>:<NUM>:<NUM> INFO <NUM> --- [io-<NUM>-exec-<NUM>] f.microservice.service.BasicServiceImpl : [Basic Information Service][Query For Station Id] Station Id: Shang Hai,52373,0.029423033707865167,27792
+tt,5,<NUM>-<NUM>-<NUM> <NUM>:<NUM>:<NUM> INFO <NUM> --- [io-<NUM>-exec-<NUM>] travel.service.TravelServiceImpl : [Travel Service][Get Route By Id] Route ID：<UUID>,44143,0.02479943820224719,27792
+tt,6,<NUM>-<NUM>-<NUM> <NUM>:<NUM>:<NUM> INFO <NUM> --- [io-<NUM>-exec-<NUM>] f.microservice.service.BasicServiceImpl : [Basic Information Service][Query For Station Id] Station Id: Nan Jing,43856,0.024638202247191012,27792
+tt,7,<NUM>-<NUM>-<NUM> <NUM>:<NUM>:<NUM> INFO <NUM> --- [o-<NUM>-exec-<NUM>] route.controller.RouteController : Route id: <UUID>,41653,0.02340056179775281,27792
+tt,8,<NUM>-<NUM>-<NUM> <NUM>:<NUM>:<NUM> INFO <NUM> --- [io-<NUM>-exec-<NUM>] travel<NUM>.service.Travel<NUM>ServiceImpl : [Travel Other Service][Get Route By Id] Success.,39504,0.022193258426966293,27792
+tt,9,<NUM>-<NUM>-<NUM> <NUM>:<NUM>:<NUM> INFO <NUM> --- [io-<NUM>-exec-<NUM>] travel<NUM>.service.Travel<NUM>ServiceImpl : [Travel Service][Get Route By Id] Route ID：<UUID>,39300,0.022078651685393257,27792
+tt,10,<NUM>-<NUM>-<NUM> <NUM>:<NUM>:<NUM> INFO <NUM> --- [o-<NUM>-exec-<NUM>] f.microservice.service.BasicServiceImpl : [Basic Information Service][Query For Station Id] Station Id: Shang Hai,30354,0.017052808988764045,27792
+tt,11,<NUM>-<NUM>-<NUM> <NUM>:<NUM>:<NUM> INFO <NUM> --- [o-<NUM>-exec-<NUM>] f.microservice.service.BasicServiceImpl : [Basic Information Service][Query For Station Id] Station Id: Nan Jing,25626,0.014396629213483145,27792
+tt,12,"<NUM>-<NUM>-<NUM> <NUM>:<NUM>:<NUM> INFO <NUM> --- [io-<NUM>-exec-<NUM>] seat.service.SeatServiceImpl : Configs is : Config(name=DirectTicketAllocationProportion, value=<NUM>, description=Allocation Proportion Of The Direct Ticket - From Start To End)",21720,0.012202247191011236,27792
+tt,13,"<IP> - - [<NUM>/Jan/<NUM>:<NUM>:<NUM>:<NUM> +<NUM>] ""POST /api/v<NUM>/users/login HTTP/<NUM>"" <NUM> <NUM> ""http://<IP>/client_login.html"" ""Mozilla/<NUM> (Macintosh; Intel Mac OS X <NUM>_<NUM>_<NUM>) AppleWebKit/<NUM> (KHTML, like Gecko) Chrome/<NUM>.<NUM> Safari/<NUM>",18419,0.010347752808988765,27792
+tt,14,"<IP> - - [<NUM>/Jan/<NUM>:<NUM>:<NUM>:<NUM> +<NUM>] ""POST /api/v<NUM>/travel<NUM>service/trips/left HTTP/<NUM>"" <NUM> <NUM> ""-"" ""Mozilla/<NUM> (Macintosh; Intel Mac OS X <NUM>_<NUM>_<NUM>) AppleWebKit/<NUM> (KHTML, like Gecko) Chrome/<NUM>.<NUM> Safari/<NUM>",17092,0.009602247191011236,27792
+tt,15,"<NUM>-<NUM>-<NUM> <NUM>:<NUM>:<NUM> INFO <NUM> --- [io-<NUM>-exec-<NUM>] travel.service.TravelServiceImpl : Query for Station id is: Response(status=<NUM>, msg=Success, data=shanghai)",16229,0.00911741573033708,27792
+tt,16,<NUM>-<NUM>-<NUM> <NUM>:<NUM>:<NUM> INFO <NUM> --- [io-<NUM>-exec-<NUM>] auth.service.impl.TokenServiceImpl : <UUID> USER ID,14230,0.00799438202247191,27792
+tt,17,<NUM>-<NUM>-<NUM> <NUM>:<NUM>:<NUM> INFO <NUM> --- [o-<NUM>-exec-<NUM>] travel<NUM>.controller.Travel<NUM>Controller : [Get Route By Trip ID] TripId: Z<NUM>,13779,0.007741011235955057,27792
+tt,18,<NUM>-<NUM>-<NUM> <NUM>:<NUM>:<NUM> INFO <NUM> --- [io-<NUM>-exec-<NUM>] price.service.PriceServiceImpl : [Price Service][Find By Route Id And Train Type],13560,0.0076179775280898875,27792
+tt,19,<NUM>-<NUM>-<NUM> <NUM>:<NUM>:<NUM> INFO <NUM> --- [o-<NUM>-exec-<NUM>] travel<NUM>.service.Travel<NUM>ServiceImpl : [Get Route By Trip ID] Success,13497,0.007582584269662921,27792
+tt,20,"<NUM>-<NUM>-<NUM> <NUM>:<NUM>:<NUM> INFO <NUM> --- [io-<NUM>-exec-<NUM>] travel.service.TravelServiceImpl : Route is: Route{id='<UUID>', stations=[shanghai, suzhou], distances=[<NUM>, <NUM>], startStationId='shanghai', terminalStationId='suzhou'}",13491,0.007579213483146067,27792
+tt,21,"<NUM>-<NUM>-<NUM> <NUM>:<NUM>:<NUM> INFO <NUM> --- [o-<NUM>-exec-<NUM>] travel<NUM>.service.Travel<NUM>ServiceImpl : Get Rest tickets num is: Response(status=<NUM>, msg=Get Left Ticket of Internal Success, data=<NUM>)",13448,0.007555056179775281,27792
+tt,22,"<NUM>-<NUM>-<NUM> <NUM>:<NUM>:<NUM> INFO <NUM> --- [io-<NUM>-exec-<NUM>] travel.service.TravelServiceImpl : Routes Response is : Response(status=<NUM>, msg=Success, data={id=<UUID>, stations=[shanghai, suzhou], distances=[<NUM>, <NUM>], startStationId=shanghai, terminalStationId=suzhou})",13427,0.007543258426966292,27792
+tt,23,"<NUM>-<NUM>-<NUM> <NUM>:<NUM>:<NUM> INFO <NUM> --- [io-<NUM>-exec-<NUM>] seat.service.SeatServiceImpl : [SeatService getLeftTicketOfInterval] The result of getTrainTypeResult is Response(status=<NUM>, msg=Success query Train by trip id, data=TrainType(id=ZhiDa, economyClass=<NUM>, confortClass=<NUM>",13371,0.0075117977528089885,27792
+tt,24,<NUM>-<NUM>-<NUM> <NUM>:<NUM>:<NUM> INFO <NUM> --- [o-<NUM>-exec-<NUM>] travel<NUM>.service.Travel<NUM>ServiceImpl : [Train Service] calculate time：<NUM> time: Sat May <NUM> <NUM>:<NUM>:<NUM> GMT <NUM>,13242,0.00743932584269663,27792
+tt,25,<NUM>-<NUM>-<NUM> <NUM>:<NUM>:<NUM> INFO <NUM> --- [io-<NUM>-exec-<NUM>] seat.service.SeatServiceImpl : [SeatService getLeftTicketOfInterval] TrainNumber start with other capital,13114,0.0073674157303370786,27792
+tt,26,<NUM>-<NUM>-<NUM> <NUM>:<NUM>:<NUM> INFO <NUM> --- [io-<NUM>-exec-<NUM>] auth.security.UserDetailsServiceImpl : UsernamePasswordAuthenticationToken username :fdse_microservice,12797,0.007189325842696629,27792
+tt,27,"<NUM>-<NUM>-<NUM> <NUM>:<NUM>:<NUM> INFO <NUM> --- [o-<NUM>-exec-<NUM>] seat.service.SeatServiceImpl : Configs is : Config(name=DirectTicketAllocationProportion, value=<NUM>, description=Allocation Proportion Of The Direct Ticket - From Start To End)",12769,0.007173595505617978,27792
+tt,28,<NUM>-<NUM>-<NUM> <NUM>:<NUM>:<NUM> INFO <NUM> --- [io-<NUM>-exec-<NUM>] auth.service.impl.TokenServiceImpl : LOGIN USER :fdse_microservice __ <NUM> __ null,12570,0.007061797752808989,27792
+tt,29,<NUM>-<NUM>-<NUM> <NUM>:<NUM>:<NUM> INFO <NUM> --- [io-<NUM>-exec-<NUM>] f.microservice.service.BasicServiceImpl : [Basic Information Service][Get Route By Id] Route ID：<UUID>,11715,0.006581460674157304,27792
+tt,30,<NUM>-<NUM>-<NUM> <NUM>:<NUM>:<NUM> INFO <NUM> --- [io-<NUM>-exec-<NUM>] f.microservice.service.BasicServiceImpl : [Basic Information Service][Check Station Exists] Station Name: Shang Hai,11528,0.006476404494382022,27792

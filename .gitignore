@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Data and model files are not stored in the repository (see data/)
+data/**/*
+!data/*/
+!data/*/dataset_link.txt
+*.pt
+*.npz
+*.parquet
+*.npy
+
+# Operating system and editor files
+.DS_Store
+~$*

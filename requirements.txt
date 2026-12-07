@@ -1,0 +1,10 @@
+# Packages for all stages of AMSFuse.
+#
+# Google Colab and Kaggle already include PyTorch, Transformers, NumPy, pandas, scikit-learn,
+# SciPy, PyArrow and Matplotlib, so they are not reinstalled here. The versions used for the
+# thesis are listed in README.md (section "Software versions").
+drain3==0.9.11
+huggingface_hub>=0.23
+remotezip>=0.12
+python-pptx>=0.6
+psutil>=5.9

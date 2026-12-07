@@ -1,0 +1,17 @@
+RCAEval benchmark (Pham et al., 2025) - RE2 suite
+=================================================
+
+Code and documentation:   https://github.com/phamquiluan/RCAEval
+Data (Zenodo):            https://zenodo.org/records/14504481
+Data (Hugging Face):      https://huggingface.co/datasets/phamquiluan/RCAEval
+Licence:                  CC BY 4.0
+
+Part used in this study
+    RE2 suite: Online Boutique (RE2-OB), Sock Shop (RE2-SS) and Train Ticket (RE2-TT),
+    90 fault cases each (270 in total), six fault types (CPU, memory, disk, delay, loss,
+    socket). About 3 GB.
+
+How the notebooks get it
+    notebooks/01_eda.ipynb and notebooks/02a_prepare_rcaeval.ipynb download RE2 directly
+    from Hugging Face (files re2* and cases.parquet) into /content/data/rcaeval on Colab.
+    Nothing needs to be downloaded by hand.

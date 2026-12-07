@@ -1,0 +1,16 @@
+LEMMA-RCA (Zheng et al., 2024) - Product Review, scenario 20220606
+==================================================================
+
+Project website:          https://lemma-rca.github.io
+Data (Hugging Face):      https://huggingface.co/Lemma-RCA-NEC
+Dataset used:             https://huggingface.co/datasets/Lemma-RCA-NEC/Product_Review_Original
+
+Part used in this study
+    Product Review (Bookinfo application), scenario 20220606 only: one real incident over
+    about 49 hours, 8 services. The file 20220606.zip is about 9.9 GB. Logs and metrics are
+    used as a case study for transfer (RQ3b).
+
+How the notebooks get it
+    notebooks/02c_prepare_lemma.ipynb downloads 20220606.zip from Hugging Face into
+    /content/data on Colab. Nothing needs to be downloaded by hand. About 21 GB of free
+    disk is needed while it is unzipped.

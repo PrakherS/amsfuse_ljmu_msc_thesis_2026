@@ -1,0 +1,18 @@
+LO2v2: An Updated and Improved Microservice Dataset of Logs and Metrics (Bakhtin et al., 2026)
+============================================================================================
+
+Data (Zenodo):            https://zenodo.org/records/18937117
+DOI:                      https://doi.org/10.5281/zenodo.18937117
+Licence:                  CC BY 4.0
+Earlier release (LO2):    https://zenodo.org/records/14938118 (superseded by LO2v2, named
+                          in the research proposal)
+
+Part used in this study
+    Light-OAuth2 system, 115 runs of 54 tests each (114 used: one run is incomplete).
+    Only two files are needed: light-oauth2-logs.zip (about 2.9 GB) and
+    LO2v2-metrics.zip (about 1.3 GB). The 65 GB raw archive is not needed.
+    Logs and metrics are used. The sparse traces are not.
+
+How the notebooks get it
+    notebooks/02b_prepare_lo2v2.ipynb downloads the two zips from Zenodo into
+    /content/lo2v2 on Colab. Nothing needs to be downloaded by hand.

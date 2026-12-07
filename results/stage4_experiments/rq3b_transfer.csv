@@ -1,0 +1,6 @@
+trained on (logs + metrics),method,LO2v2 zero-shot AUPRC,LO2v2 zero-shot AUROC,LO2v2 few-shot k=5 AUROC,LO2v2 few-shot k=10 AUROC,LEMMA AUROC (label: load start),LEMMA AUROC (label: first errors)
+Train Ticket,AMSFuse (cross-modal attention),0.9808 ± 0.0022 (n=5),0.4818 ± 0.0571 (n=5),0.6171 ± 0.0730 (n=5),0.6626 ± 0.0365 (n=5),0.4435 ± 0.4105 (n=5),0.5948 ± 0.5361 (n=5)
+Train Ticket,Concatenation,0.9807 ± 0.0016 (n=5),0.4793 ± 0.0571 (n=5),0.5933 ± 0.0794 (n=5),0.6269 ± 0.0763 (n=5),0.6506 ± 0.1599 (n=5),0.7512 ± 0.3172 (n=5)
+Train Ticket,Gated,0.9805 ± 0.0020 (n=5),0.4774 ± 0.0634 (n=5),0.6194 ± 0.0656 (n=5),0.6426 ± 0.0486 (n=5),0.2857 ± 0.2068 (n=5),0.2589 ± 0.2574 (n=5)
+Train Ticket,Decision-level,0.9813 ± 0.0015 (n=5),0.4849 ± 0.0576 (n=5),0.5681 ± 0.0477 (n=5),0.6207 ± 0.0496 (n=5),0.0778 ± 0.0909 (n=5),0.0587 ± 0.1165 (n=5)
+LO2v2 itself (reference),AMSFuse (cross-modal attention),0.9929 (n=1),0.7204 (n=1),,,,

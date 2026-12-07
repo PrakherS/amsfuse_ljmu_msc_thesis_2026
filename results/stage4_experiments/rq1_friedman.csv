@@ -1,0 +1,6 @@
+blocks,Friedman chi-square,p,note
+15,1.114,0.7736,
+,,,mean rank AMSFuse (cross-modal attention): 2.50 (1 = best)
+,,,mean rank Concatenation: 2.77 (1 = best)
+,,,mean rank Gated: 2.43 (1 = best)
+,,,mean rank Decision-level: 2.30 (1 = best)

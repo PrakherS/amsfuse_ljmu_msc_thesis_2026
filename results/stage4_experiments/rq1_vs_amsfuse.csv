@@ -1,0 +1,23 @@
+system,AMSFuse vs,splits,mean AUPRC difference,paired 95% CI,Wilcoxon p,effect size (r)
+Online Boutique,Concatenation,5,-0.0001,-0.0003 – 0.0000,0.125,-1.0
+Online Boutique,Gated,5,0.0001,-0.0000 – 0.0002,0.625,0.4
+Online Boutique,Decision-level,5,-0.0001,-0.0002 – 0.0000,0.125,-1.0
+Online Boutique,Isolation Forest (metrics),5,0.0263,0.0157 – 0.0368,0.0625,1.0
+Online Boutique,DeepLog (logs),5,0.1505,0.1204 – 0.1808,0.0625,1.0
+Online Boutique,TraceAnomaly (traces),5,0.0899,0.0667 – 0.1157,0.0625,1.0
+Sock Shop,Concatenation,5,0.001,-0.0003 – 0.0026,0.3125,0.6
+Sock Shop,Gated,5,-0.0002,-0.0008 – 0.0004,0.625,-0.333
+Sock Shop,Decision-level,5,0.0049,-0.0002 – 0.0122,0.625,0.333
+Sock Shop,Isolation Forest (metrics),5,0.0245,0.0144 – 0.0343,0.0625,1.0
+Sock Shop,DeepLog (logs),5,0.1613,0.1313 – 0.1909,0.0625,1.0
+Train Ticket,Concatenation,5,0.0008,0.0001 – 0.0018,0.1875,0.733
+Train Ticket,Gated,5,0.0003,-0.0001 – 0.0009,0.3125,0.6
+Train Ticket,Decision-level,5,0.0003,-0.0003 – 0.0010,0.3125,0.6
+Train Ticket,Isolation Forest (metrics),5,0.0517,0.0368 – 0.0671,0.0625,1.0
+Train Ticket,DeepLog (logs),5,0.1961,0.1664 – 0.2322,0.0625,1.0
+Train Ticket,TraceAnomaly (traces),5,0.0757,0.0523 – 0.0983,0.0625,1.0
+All RCAEval systems,Concatenation,15,0.0006,,0.1981,0.39
+All RCAEval systems,Gated,15,0.0001,,0.5098,0.2
+All RCAEval systems,Decision-level,15,0.0017,,0.4703,0.219
+All RCAEval systems,Isolation Forest (metrics),15,0.0342,,0.0001,1.0
+All RCAEval systems,DeepLog (logs),15,0.1693,,0.0001,1.0

@@ -1,0 +1,5 @@
+method,runs,ms per window (mean),parameters
+AMSFuse (cross-modal attention),15,5.29,284801
+Concatenation,15,4.51,259585
+Decision-level,15,4.96,259846
+Gated,15,4.71,288193

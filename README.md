@@ -24,6 +24,7 @@ DeepLog and TraceAnomaly) are also included.
 ## Repository layout
 
 ```
+├── literature_review/  search log, screening results and the arXiv export script (thesis Section 2.2)
 ├── data/            one folder per dataset, each with dataset_link.txt (the data itself is not stored here)
 ├── src/             the code, one folder per stage, in the order it was developed
 │   ├── stage1_eda/

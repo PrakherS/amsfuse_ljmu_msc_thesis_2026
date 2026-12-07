@@ -1,0 +1,33 @@
+{
+ "run": "/content/drive/MyDrive/AMSFuse/runs/rcaeval_tt/W30/baseline_deeplog/split0_seed42",
+ "method": "deeplog",
+ "seconds": 16.5,
+ "val": {
+  "n_windows": 1980,
+  "label_1_share": 0.6363636363636364,
+  "auprc": 0.8334713419458615,
+  "auroc": 0.764291225749559,
+  "threshold": 0.5331520702853926,
+  "precision": 0.7070175438596491,
+  "recall": 0.9595238095238096,
+  "f1": 0.8141414141414142,
+  "tp": 1209,
+  "fp": 501,
+  "fn": 51,
+  "tn": 219
+ },
+ "test": {
+  "n_windows": 1980,
+  "label_1_share": 0.6363636363636364,
+  "auprc": 0.798922630710625,
+  "auroc": 0.6512764550264549,
+  "threshold": 0.5331520702853926,
+  "precision": 0.6487455197132617,
+  "recall": 0.861904761904762,
+  "f1": 0.7402862985685071,
+  "tp": 1086,
+  "fp": 588,
+  "fn": 174,
+  "tn": 132
+ }
+}

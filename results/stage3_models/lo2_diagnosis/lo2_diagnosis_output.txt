@@ -1,0 +1,28 @@
+[16:42:12] lo2v2: 30/92 cases loaded (78 s)
+[16:43:31] lo2v2: 60/92 cases loaded (157 s)
+[16:44:49] lo2v2: 90/92 cases loaded (235 s)
+[16:44:54] lo2v2: 92/92 cases loaded (240 s)
+[16:44:54] train windows 30070 (520 normal), test windows 10015 (192 normal)
+                                auroc   auprc  auprc_if_guessing
+A template shares              0.9575  0.9991             0.9808
+B template present             0.9098  0.9967             0.9808
+C our log input (mean vector)  0.9355  0.9987             0.9808
+D our metric input             0.5488  0.9846             0.9808
+
+Templates that appear most differently in normal and error windows:
+    present_in_normal  present_in_error                                                                                                                                                                                                                               template
+79             0.0000            0.1750                                                                                                                                                                          ValidatorHandler handleRequest: There is an Validation Error:
+27             0.0000            0.1625                                                                                                                                                         LightHttpHandler setExchangeStatus: <*> <*> is not found.","severity":"ERROR"}
+80             0.0000            0.1163  LightHttpHandler setExchangeStatus: {"statusCode":<NUM>,"code":"<ID>","message":"VALIDATOR_REQUEST_PARAMETER_QUERY_MISSING","description":"Query parameter <*> is required on path <*> but not found in request.","severity":"ERROR"}
+72             0.7481            0.8043                                                                                                                                                                                          Oauth<NUM>TokenPostHandler handleRequest: <*>
+85             0.0000            0.0546                                                                                                                                                                                        Caused by: java.lang.NullPointerException: null
+84             0.0000            0.0546                                                                                                                                               com.hazelcast.nio.serialization.HazelcastSerializationException: Failed to serialize <*>
+88             0.0000            0.0537                                                                                                                                       com.networknt.exception.ApiException: <*> codeVerifier length <*> <*> limit , codeVerifier = <*>
+9              0.2058            0.1683                                                                                                                          HikariPool logPoolState: HikariPool-<NUM> - Pool stats (total=<NUM>, active=<NUM>, idle=<NUM>, waiting=<NUM>)
+87             0.0000            0.0363                       LightHttpHandler setExchangeStatus: {"statusCode":<NUM>,"code":"<ID>","message":"PASSWORD_PASSWORDCONFIRM_NOT_MATCH","description":"Password <ID> and PasswordConfirm <ID> are not matched.","severity":"ERROR"}
+74             0.6115            0.6442                                                       com.networknt.exception.ApiException: {"statusCode":<NUM>,"code":"<ID>","message":"REFRESH_TOKEN_NOT_FOUND","description":"Refresh token <ID> is not found.","severity":"ERROR"}
+93             0.0000            0.0204                                        LightHttpHandler setExchangeStatus: {"statusCode":<NUM>,"code":"<ID>","message":"INVALID_CODE_CHALLENGE_METHOD","description":"Invalid PKCE code challenge method invalid.","severity":"ERROR"}
+96             0.0000            0.0200                                                                                                                                security sendChallenges: Sending authentication challenge for HttpServerExchange{ GET /oauth<NUM>/code}
+97             0.0000            0.0200                                           security authenticationFailed: Authentication failed with message <ID>: Authentication failed, requested user name 'admin' and mechanism BASIC for HttpServerExchange{ GET /oauth<NUM>/code}
+95             0.0000            0.0200                                                                                                                                                LightBasicAuthenticationMechanism sendChallenge: Sending basic auth challenge %s for %s
+91             0.0000            0.0199                                                                          LightHttpHandler setExchangeStatus: {"statusCode":<NUM>,"code":"<ID>","message":"SERVICE_NOT_FOUND","description":"Service is not found.","severity":"ERROR"}

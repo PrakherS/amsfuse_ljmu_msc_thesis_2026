@@ -1,0 +1,22 @@
+{
+ "A template shares": {
+  "auroc": 0.9575,
+  "auprc": 0.9991,
+  "auprc_if_guessing": 0.9808
+ },
+ "B template present": {
+  "auroc": 0.9098,
+  "auprc": 0.9967,
+  "auprc_if_guessing": 0.9808
+ },
+ "C our log input (mean vector)": {
+  "auroc": 0.9355,
+  "auprc": 0.9987,
+  "auprc_if_guessing": 0.9808
+ },
+ "D our metric input": {
+  "auroc": 0.5488,
+  "auprc": 0.9846,
+  "auprc_if_guessing": 0.9808
+ }
+}

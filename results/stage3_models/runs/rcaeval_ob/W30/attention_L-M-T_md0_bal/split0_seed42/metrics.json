@@ -1,0 +1,36 @@
+{
+ "run": "rcaeval_ob/W30/attention_L-M-T_md0_bal/split0_seed42",
+ "best_epoch": 2,
+ "epochs_run": 8,
+ "val": {
+  "n_windows": 1936,
+  "label_1_share": 0.628099173553719,
+  "auprc": 1.0,
+  "auroc": 1.0,
+  "threshold": 0.005311232525855303,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "tp": 1216,
+  "fp": 0,
+  "fn": 0,
+  "tn": 720
+ },
+ "test": {
+  "n_windows": 1929,
+  "label_1_share": 0.6267496111975117,
+  "auprc": 1.0,
+  "auroc": 1.0,
+  "threshold": 0.005311232525855303,
+  "precision": 0.9975247524752475,
+  "recall": 1.0,
+  "f1": 0.9987608426270136,
+  "tp": 1209,
+  "fp": 3,
+  "fn": 0,
+  "tn": 717
+ },
+ "latency_ms_per_window": 7.194487759999788,
+ "n_parameters": 284801,
+ "device": "cuda"
+}

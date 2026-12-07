@@ -1,0 +1,10 @@
+{
+ "proc": "/content/drive/MyDrive/AMSFuse/data/processed",
+ "runs": "/content/drive/MyDrive/AMSFuse/runs",
+ "data": "rcaeval/ss",
+ "method": "deeplog",
+ "W": 30,
+ "split": 0,
+ "seed": 42,
+ "force": false
+}

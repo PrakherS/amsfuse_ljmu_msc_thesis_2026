@@ -1,0 +1,33 @@
+{
+ "run": "/content/drive/MyDrive/AMSFuse/runs/rcaeval_ob/W30/baseline_iforest/split0_seed42",
+ "method": "iforest",
+ "seconds": 3.1,
+ "val": {
+  "n_windows": 1936,
+  "label_1_share": 0.628099173553719,
+  "auprc": 0.9409412481942669,
+  "auroc": 0.9096228527046782,
+  "threshold": 0.4254291284646039,
+  "precision": 0.8595419847328244,
+  "recall": 0.9259868421052632,
+  "f1": 0.8915281076801267,
+  "tp": 1126,
+  "fp": 184,
+  "fn": 90,
+  "tn": 536
+ },
+ "test": {
+  "n_windows": 1929,
+  "label_1_share": 0.6267496111975117,
+  "auprc": 0.9793567995879182,
+  "auroc": 0.9656051833471188,
+  "threshold": 0.4254291284646039,
+  "precision": 0.8191126279863481,
+  "recall": 0.9925558312655087,
+  "f1": 0.8975317875841436,
+  "tp": 1200,
+  "fp": 265,
+  "fn": 9,
+  "tn": 455
+ }
+}

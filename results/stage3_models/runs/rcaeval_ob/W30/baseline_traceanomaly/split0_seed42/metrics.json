@@ -1,0 +1,33 @@
+{
+ "run": "/content/drive/MyDrive/AMSFuse/runs/rcaeval_ob/W30/baseline_traceanomaly/split0_seed42",
+ "method": "traceanomaly",
+ "seconds": 6.4,
+ "val": {
+  "n_windows": 1936,
+  "label_1_share": 0.628099173553719,
+  "auprc": 0.9011794401972053,
+  "auroc": 0.8683799342105263,
+  "threshold": 0.6060935258865356,
+  "precision": 0.829248366013072,
+  "recall": 0.834703947368421,
+  "f1": 0.8319672131147542,
+  "tp": 1015,
+  "fp": 209,
+  "fn": 201,
+  "tn": 511
+ },
+ "test": {
+  "n_windows": 1929,
+  "label_1_share": 0.6267496111975117,
+  "auprc": 0.9430421999940302,
+  "auroc": 0.9065446650124069,
+  "threshold": 0.6060935258865356,
+  "precision": 0.8245341614906833,
+  "recall": 0.8784119106699751,
+  "f1": 0.8506207448938726,
+  "tp": 1062,
+  "fp": 226,
+  "fn": 147,
+  "tn": 494
+ }
+}

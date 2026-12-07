@@ -1,0 +1,138 @@
+dataset,window,check,value,expected,ok
+rcaeval/ob,10s,windows in the file = layout.json,20240.0,20240,True
+rcaeval/ob,10s,left out: transition,90.0,,True
+rcaeval/ob,10s,left out: label -1,0.0,,True
+rcaeval/ob,10s,left out: excluded case,0.0,,True
+rcaeval/ob,10s,windows kept,20150.0,,True
+rcaeval/ob,10s,label 1 share of kept windows (%),62.9,,True
+rcaeval/ob,10s,kept windows inside the scaling period,0.0,0,True
+rcaeval/ob,10s,excluded cases still present,0.0,0,True
+rcaeval/ob,30s,windows in the file = layout.json,9985,9985,True
+rcaeval/ob,30s,left out: transition,180,,True
+rcaeval/ob,30s,left out: label -1,0,,True
+rcaeval/ob,30s,left out: excluded case,0,,True
+rcaeval/ob,30s,windows kept,9805,,True
+rcaeval/ob,30s,label 1 share of kept windows (%),63.3,,True
+rcaeval/ob,30s,kept windows inside the scaling period,0,0,True
+rcaeval/ob,30s,excluded cases still present,0,0,True
+rcaeval/ob,30s,metrics shape / all values finite,"(30, 12, 16)",,True
+rcaeval/ob,30s,logs shape / all values finite,"(6, 776)",,True
+rcaeval/ob,30s,trace_node shape / all values finite,"(6, 12, 5)",,True
+rcaeval/ob,30s,trace_adj shape / all values finite,"(12, 12)",,True
+rcaeval/ob,30s,cases with logs / with traces,90 / 90 of 90,,True
+rcaeval/ob,60s,windows in the file = layout.json,4902.0,4902,True
+rcaeval/ob,60s,left out: transition,180.0,,True
+rcaeval/ob,60s,left out: label -1,0.0,,True
+rcaeval/ob,60s,left out: excluded case,0.0,,True
+rcaeval/ob,60s,windows kept,4722.0,,True
+rcaeval/ob,60s,label 1 share of kept windows (%),63.8,,True
+rcaeval/ob,60s,kept windows inside the scaling period,0.0,0,True
+rcaeval/ob,60s,excluded cases still present,0.0,0,True
+rcaeval/ss,10s,windows in the file = layout.json,20430.0,20430,True
+rcaeval/ss,10s,left out: transition,90.0,,True
+rcaeval/ss,10s,left out: label -1,0.0,,True
+rcaeval/ss,10s,left out: excluded case,0.0,,True
+rcaeval/ss,10s,windows kept,20340.0,,True
+rcaeval/ss,10s,label 1 share of kept windows (%),63.3,,True
+rcaeval/ss,10s,kept windows inside the scaling period,0.0,0,True
+rcaeval/ss,10s,excluded cases still present,0.0,0,True
+rcaeval/ss,30s,windows in the file = layout.json,10080,10080,True
+rcaeval/ss,30s,left out: transition,180,,True
+rcaeval/ss,30s,left out: label -1,0,,True
+rcaeval/ss,30s,left out: excluded case,0,,True
+rcaeval/ss,30s,windows kept,9900,,True
+rcaeval/ss,30s,label 1 share of kept windows (%),63.6,,True
+rcaeval/ss,30s,kept windows inside the scaling period,0,0,True
+rcaeval/ss,30s,excluded cases still present,0,0,True
+rcaeval/ss,30s,metrics shape / all values finite,"(30, 15, 16)",,True
+rcaeval/ss,30s,logs shape / all values finite,"(6, 776)",,True
+rcaeval/ss,30s,trace_node shape / all values finite,"(6, 15, 5)",,True
+rcaeval/ss,30s,trace_adj shape / all values finite,"(15, 15)",,True
+rcaeval/ss,30s,cases with logs / with traces,90 / 0 of 90,,True
+rcaeval/ss,60s,windows in the file = layout.json,4950.0,4950,True
+rcaeval/ss,60s,left out: transition,180.0,,True
+rcaeval/ss,60s,left out: label -1,0.0,,True
+rcaeval/ss,60s,left out: excluded case,0.0,,True
+rcaeval/ss,60s,windows kept,4770.0,,True
+rcaeval/ss,60s,label 1 share of kept windows (%),64.2,,True
+rcaeval/ss,60s,kept windows inside the scaling period,0.0,0,True
+rcaeval/ss,60s,excluded cases still present,0.0,0,True
+rcaeval/tt,10s,windows in the file = layout.json,20430.0,20430,True
+rcaeval/tt,10s,left out: transition,90.0,,True
+rcaeval/tt,10s,left out: label -1,0.0,,True
+rcaeval/tt,10s,left out: excluded case,0.0,,True
+rcaeval/tt,10s,windows kept,20340.0,,True
+rcaeval/tt,10s,label 1 share of kept windows (%),63.3,,True
+rcaeval/tt,10s,kept windows inside the scaling period,0.0,0,True
+rcaeval/tt,10s,excluded cases still present,0.0,0,True
+rcaeval/tt,30s,windows in the file = layout.json,10080,10080,True
+rcaeval/tt,30s,left out: transition,180,,True
+rcaeval/tt,30s,left out: label -1,0,,True
+rcaeval/tt,30s,left out: excluded case,0,,True
+rcaeval/tt,30s,windows kept,9900,,True
+rcaeval/tt,30s,label 1 share of kept windows (%),63.6,,True
+rcaeval/tt,30s,kept windows inside the scaling period,0,0,True
+rcaeval/tt,30s,excluded cases still present,0,0,True
+rcaeval/tt,30s,metrics shape / all values finite,"(30, 68, 16)",,True
+rcaeval/tt,30s,logs shape / all values finite,"(6, 776)",,True
+rcaeval/tt,30s,trace_node shape / all values finite,"(6, 68, 5)",,True
+rcaeval/tt,30s,trace_adj shape / all values finite,"(68, 68)",,True
+rcaeval/tt,30s,cases with logs / with traces,89 / 90 of 90,,True
+rcaeval/tt,60s,windows in the file = layout.json,4950.0,4950,True
+rcaeval/tt,60s,left out: transition,180.0,,True
+rcaeval/tt,60s,left out: label -1,0.0,,True
+rcaeval/tt,60s,left out: excluded case,0.0,,True
+rcaeval/tt,60s,windows kept,4770.0,,True
+rcaeval/tt,60s,label 1 share of kept windows (%),64.2,,True
+rcaeval/tt,60s,kept windows inside the scaling period,0.0,0,True
+rcaeval/tt,60s,excluded cases still present,0.0,0,True
+lo2v2,10s,windows in the file = layout.json,132305.0,132305,True
+lo2v2,10s,left out: mixed,18347.0,,True
+lo2v2,10s,left out: label -1,0.0,,True
+lo2v2,10s,left out: excluded case,325.0,,True
+lo2v2,10s,windows kept,113633.0,,True
+lo2v2,10s,label 1 share of kept windows (%),98.3,,True
+lo2v2,10s,kept windows inside the scaling period,0.0,0,True
+lo2v2,10s,excluded cases still present,0.0,0,True
+lo2v2,30s,windows in the file = layout.json,65947,65947,True
+lo2v2,30s,left out: mixed,16104,,True
+lo2v2,30s,left out: label -1,0,,True
+lo2v2,30s,left out: excluded case,144,,True
+lo2v2,30s,windows kept,49699,,True
+lo2v2,30s,label 1 share of kept windows (%),98.3,,True
+lo2v2,30s,kept windows inside the scaling period,0,0,True
+lo2v2,30s,excluded cases still present,0,0,True
+lo2v2,30s,metrics shape / all values finite,"(30, 8, 16)",,True
+lo2v2,30s,logs shape / all values finite,"(6, 776)",,True
+lo2v2,30s,trace_node shape / all values finite,"(6, 8, 5)",,True
+lo2v2,30s,trace_adj shape / all values finite,"(8, 8)",,True
+lo2v2,30s,cases with logs / with traces,114 / 0 of 114,,True
+lemma,10s,windows in the file = layout.json,34679.0,34679,True
+lemma,10s,left out: transition,1.0,,True
+lemma,10s,left out: label -1,0.0,,True
+lemma,10s,left out: excluded case,0.0,,True
+lemma,10s,windows kept,34678.0,,True
+lemma,10s,label 1 share of kept windows (%),52.2,,True
+lemma,10s,kept windows inside the scaling period,0.0,0,True
+lemma,10s,excluded cases still present,0.0,0,True
+lemma,30s,windows in the file = layout.json,17338,17338,True
+lemma,30s,left out: transition,2,,True
+lemma,30s,left out: label -1,0,,True
+lemma,30s,left out: excluded case,0,,True
+lemma,30s,windows kept,17336,,True
+lemma,30s,label 1 share of kept windows (%),52.2,,True
+lemma,30s,kept windows inside the scaling period,0,0,True
+lemma,30s,excluded cases still present,0,0,True
+lemma,30s,metrics shape / all values finite,"(30, 8, 16)",,True
+lemma,30s,logs shape / all values finite,"(6, 776)",,True
+lemma,30s,trace_node shape / all values finite,"(6, 8, 5)",,True
+lemma,30s,trace_adj shape / all values finite,"(8, 8)",,True
+lemma,30s,cases with logs / with traces,1 / 1 of 1,,True
+lemma,60s,windows in the file = layout.json,8668.0,8668,True
+lemma,60s,left out: transition,2.0,,True
+lemma,60s,left out: label -1,0.0,,True
+lemma,60s,left out: excluded case,0.0,,True
+lemma,60s,windows kept,8666.0,,True
+lemma,60s,label 1 share of kept windows (%),52.3,,True
+lemma,60s,kept windows inside the scaling period,0.0,0,True
+lemma,60s,excluded cases still present,0.0,0,True

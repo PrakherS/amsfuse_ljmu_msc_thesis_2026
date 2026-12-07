@@ -1,0 +1,36 @@
+{
+ "run": "rcaeval_ob/W30/attention_L-M-T_md0_placebo510/split0_seed42",
+ "best_epoch": 0,
+ "epochs_run": 6,
+ "val": {
+  "n_windows": 684,
+  "label_1_share": 0.5,
+  "auprc": 0.6483703918983177,
+  "auroc": 0.5885828118053419,
+  "threshold": 0.5413013100624084,
+  "precision": 0.5,
+  "recall": 0.9853801169590644,
+  "f1": 0.6633858267716536,
+  "tp": 337,
+  "fp": 337,
+  "fn": 5,
+  "tn": 5
+ },
+ "test": {
+  "n_windows": 684,
+  "label_1_share": 0.5,
+  "auprc": 0.5863173925575916,
+  "auroc": 0.5884716664956738,
+  "threshold": 0.5413013100624084,
+  "precision": 0.5,
+  "recall": 1.0,
+  "f1": 0.6666666666666666,
+  "tp": 342,
+  "fp": 342,
+  "fn": 0,
+  "tn": 0
+ },
+ "latency_ms_per_window": 5.100673744999824,
+ "n_parameters": 286353,
+ "device": "cuda"
+}

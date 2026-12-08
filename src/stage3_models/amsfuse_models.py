@@ -35,8 +35,8 @@ Why the metric and trace encoders share their weights across services
 Missing signals
     present[b, m] = 0 means signal m is missing for window b: Sock Shop and LO2v2 have no
     traces, modality dropout removes a signal during training (RQ2), and Stage 4 removes
-    signals at test time. A missing signal's tokens are set to zero, as in the proposal
-    (Section 7.8), and the attention layer is told to ignore them.
+    signals at test time. A missing signal's tokens are set to zero, and the attention layer
+    is told to ignore them.
 """
 import math
 

@@ -2,7 +2,7 @@
 """
 AMSFuse - Stage 3: train one model, choose its threshold, and score the test windows.
 
-What one run does (proposal Section 7.8)
+What one run does
     1. Loads one dataset folder and one of its 5 splits (train, val and test cases).
     2. Trains the model with binary cross-entropy and the Adam optimiser. After every
        epoch (one pass over the training windows) it scores the validation windows.
@@ -58,7 +58,7 @@ The placebo check (added in version 1.1)
     normal, so there is no drift to learn. A score close to 1.0 would mean drift gives the
     label away.
 
-Measures (proposal Section 7.10)
+Measures
     AUPRC (area under the precision-recall curve, the main measure) and AUROC do not need a
     threshold. Precision, recall and F1 use the threshold chosen on validation. Inference
     latency is the time to score one window, in milliseconds.
@@ -155,7 +155,7 @@ def fmt(x):
 
 
 def best_f1_threshold(y, s):
-    """The threshold with the best F1 on these windows (proposal Equation 7)."""
+    """The threshold with the best F1 on these windows."""
     if len(np.unique(y)) < 2:
         return 0.5
     p, r, t = precision_recall_curve(y, s)
@@ -271,7 +271,7 @@ def fit(a):
             t["present"] = am.modality_dropout(t["present"].cpu(), a.modality_dropout, gen).to(device)
             y = torch.as_tensor(b["label"]).to(device)
             w = torch.where(y > 0.5, torch.full_like(y, w1), torch.full_like(y, w0))
-            loss = F.binary_cross_entropy_with_logits(model(t), y, weight=w)   # proposal Equation 6, weighted
+            loss = F.binary_cross_entropy_with_logits(model(t), y, weight=w)   # weighted binary cross-entropy loss
             opt.zero_grad(set_to_none=True)
             loss.backward()
             torch.nn.utils.clip_grad_norm_(model.parameters(), 1.0)        # stops rare very large steps
@@ -475,7 +475,7 @@ def main():
     f.add_argument("--max-train-windows", type=int, default=0, help="quick sanity run on a subset (0 = all)")
     f.add_argument("--placebo-at", type=int, default=0, help="placebo check: pretend fault second (0 = off)")
     f.add_argument("--early-stop", default="auprc", choices=["auprc", "auroc"],
-                   help="validation measure for early stopping (auprc, as in the proposal, is the default)")
+                   help="validation measure for early stopping (auprc is the default)")
     f.add_argument("--weight-decay", type=float, default=0.0, help="Adam weight decay (regularisation), 0 = off")
     f.add_argument("--no-test", action="store_true", help="tuning run: score validation only, leave test unseen")
     f.add_argument("--class-weight", default="balanced", choices=["balanced", "none"],

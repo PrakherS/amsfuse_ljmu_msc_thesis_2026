@@ -66,8 +66,8 @@ after a disconnect: finished steps are skipped.
 **Before running a notebook in Colab:** open **Edit > Notebook settings** and make sure **"Omit code cell
 output when saving this notebook"** is not ticked, so that the outputs are saved with the notebook.
 
-**To keep a run in this repository:** in Colab, **File > Save a copy in GitHub**, then choose this
-repository, branch `main` and the same path (for example `notebooks/01_eda.ipynb`).
+**To keep a run in this repository:** in Colab, **File > Save** (or **File > Save a copy in GitHub**),
+then choose this repository, branch `main` and the same path (for example `notebooks/01_eda.ipynb`).
 
 ## Software versions
 
@@ -104,5 +104,6 @@ every notebook prints the versions in use.
 | `stage4_results.md` | all tables in one file |
 | `kaggle_run.log` | the log of the Kaggle run |
 
-A new run uses the same data, splits and seed (42), so its results should be very close to these. Small
-differences can come from the GPU and from library versions.
+The notebooks 01 to 03 in this repository were run again in December 2026, so their outputs can differ
+slightly from the files in `results/`. A new run uses the same data, splits and seed (42), so its results
+should be very close to these. Small differences can come from the GPU and from library versions.

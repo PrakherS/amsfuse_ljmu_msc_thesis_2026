@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-AMSFuse - Stage 3: the three single-signal sanity baselines (proposal Section 7.9).
+AMSFuse - Stage 3: the three single-signal sanity baselines.
 
 Why these baselines exist
     They check that using all three signals helps at all. Each one uses one signal only,

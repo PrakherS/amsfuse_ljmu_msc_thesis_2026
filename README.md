@@ -42,7 +42,7 @@ Each `src/` folder has a README with what its scripts do and how the code change
 | Dataset | Systems | Signals used | Size | Role | Link |
 |---|---|---|---|---|---|
 | RCAEval RE2 | Online Boutique, Sock Shop, Train Ticket | logs, metrics, traces (no traces in Sock Shop) | 270 fault cases | main data, RQ1 to RQ3a | [GitHub](https://github.com/phamquiluan/RCAEval), [Zenodo](https://zenodo.org/records/14504481) |
-| LO2v2 | Light-OAuth2 | logs, metrics | 115 runs of 54 tests (114 used) | target system for RQ3b | [Zenodo](https://zenodo.org/records/18937117) |
+| LO2v2 | Light-OAuth2 (light-oauth2-logs, LO2v2-metrics) | logs, metrics | 115 runs of 54 tests (114 used) | target system for RQ3b | [Zenodo](https://zenodo.org/records/18937117) |
 | LEMMA-RCA | Bookinfo (Product Review, scenario 20220606) | logs, metrics | one incident, 49 hours | case study for RQ3b | [website](https://lemma-rca.github.io), [Hugging Face](https://huggingface.co/Lemma-RCA-NEC) |
 
 The notebooks download the data themselves. See `data/*/dataset_link.txt` for details.

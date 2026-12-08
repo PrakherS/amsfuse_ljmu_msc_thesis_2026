@@ -31,8 +31,8 @@ NS = {"a": "http://www.w3.org/2005/Atom",
       "os": "http://a9.com/-/spec/opensearch/1.1/"}
 
 
+# Join the terms with OR for one field, for example (abs:x OR abs:"y z").
 def any_of(field, terms):
-    """('abs', ['x', '"y z"']) -> '(abs:x OR abs:"y z")'"""
     return "(" + " OR ".join(f"{field}:{t}" for t in terms) + ")"
 
 
@@ -62,6 +62,7 @@ SEARCHES = {
 }
 
 
+# Ask the arXiv API for one page of results and return the raw XML.
 def fetch(query, start, n):
     params = urllib.parse.urlencode({"search_query": query, "start": start, "max_results": n,
                                      "sortBy": "submittedDate", "sortOrder": "ascending"})
@@ -70,6 +71,7 @@ def fetch(query, start, n):
         return r.read()
 
 
+# Read the XML page and return the total hit count and the list of papers.
 def parse(xml_bytes):
     root = ET.fromstring(xml_bytes)
     total = int(root.findtext("os:totalResults", default="0", namespaces=NS))
@@ -93,6 +95,7 @@ def parse(xml_bytes):
     return total, papers
 
 
+# Run one search page by page, remove repeats, save the RIS and CSV files and return a summary row.
 def run_search(sid, spec, out):
     print(f"\n{sid}\n  query: {spec['query']}")
     first = fetch(spec["query"], 0, PAGE)
@@ -124,6 +127,7 @@ def run_search(sid, spec, out):
             "run_date": time.strftime("%d/%m/%Y")}
 
 
+# Write the papers to an RIS file that Mendeley can import.
 def write_ris(path, papers):
     with open(path, "w", encoding="utf-8", newline="\n") as f:
         for p in papers:
@@ -144,6 +148,7 @@ def write_ris(path, papers):
             f.write("ER  - \n\n")
 
 
+# Write the papers to a CSV file with empty Decision and Reason columns for screening.
 def write_csv(path, papers):
     cols = ["Decision", "Reason", "arxiv_id", "title", "authors", "year", "primary_category",
             "doi", "journal_ref", "url", "abstract"]
@@ -154,6 +159,7 @@ def write_csv(path, papers):
             w.writerow({**p, "authors": "; ".join(p["authors"]), "Decision": "", "Reason": ""})
 
 
+# Read the options, run each search and write summary.csv.
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--only", choices=list(SEARCHES), help="run a single search")

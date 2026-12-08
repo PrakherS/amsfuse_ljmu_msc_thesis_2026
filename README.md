@@ -60,7 +60,7 @@ after a disconnect: finished steps are skipped.
 | `02a_prepare_rcaeval.ipynb` | Colab, CPU (T4 optional) | about 50 min + download | Prepare RCAEval: scaling, log templates, trace summaries, windows, splits, leakage checks, deeper EDA |
 | `02b_prepare_lo2v2.ipynb` | Colab, CPU | about 52 min + download | Prepare LO2v2 in the same layout |
 | `02c_prepare_lemma.ipynb` | Colab, CPU | about 30 min + download | Prepare LEMMA-RCA scenario 20220606 in the same layout |
-| `03_models_split0.ipynb` | Colab, T4 GPU | about 2 h | Data check, the four fusion models and three baselines on split 0, controls, pack for Kaggle |
+| `03_models_split0.ipynb` | Colab, T4 GPU | about 42 min | Data check, the four fusion models and three baselines on split 0, controls, pack for Kaggle |
 | `04_experiments_kaggle.ipynb` | Kaggle, T4 GPU | about 5.6 h | The final experiments on all five splits and the statistics (kept with the outputs of the thesis run) |
 
 **Before running a notebook in Colab:** open **Edit > Notebook settings** and make sure **"Omit code cell

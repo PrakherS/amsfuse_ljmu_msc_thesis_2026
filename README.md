@@ -54,12 +54,12 @@ Each notebook clones this repository in its first cell, so no files need to be u
 data, runs and reports are kept in Google Drive under `MyDrive/AMSFuse/`, so a notebook can be continued
 after a disconnect: finished steps are skipped.
 
-| Notebook | Platform and runtime | Time (rough) | What it does |
+| Notebook | Platform and runtime | Time in the saved run | What it does |
 |---|---|---|---|
-| `01_eda.ipynb` | Colab, CPU | 15–30 min | Exploratory analysis of RCAEval RE2, the four Stage 1 figures |
-| `02a_prepare_rcaeval.ipynb` | Colab, CPU (T4 optional) | 1.5–2 h | Prepare RCAEval: scaling, log templates, trace summaries, windows, splits, leakage checks, deeper EDA |
-| `02b_prepare_lo2v2.ipynb` | Colab, CPU | 1–2 h | Prepare LO2v2 in the same layout |
-| `02c_prepare_lemma.ipynb` | Colab, CPU | 1.5–2.5 h | Prepare LEMMA-RCA scenario 20220606 in the same layout |
+| `01_eda.ipynb` | Colab, CPU | about 22 min | Exploratory analysis of RCAEval RE2, the four Stage 1 figures |
+| `02a_prepare_rcaeval.ipynb` | Colab, CPU (T4 optional) | about 50 min + download | Prepare RCAEval: scaling, log templates, trace summaries, windows, splits, leakage checks, deeper EDA |
+| `02b_prepare_lo2v2.ipynb` | Colab, CPU | about 52 min + download | Prepare LO2v2 in the same layout |
+| `02c_prepare_lemma.ipynb` | Colab, CPU | about 30 min + download | Prepare LEMMA-RCA scenario 20220606 in the same layout |
 | `03_models_split0.ipynb` | Colab, T4 GPU | about 2 h | Data check, the four fusion models and three baselines on split 0, controls, pack for Kaggle |
 | `04_experiments_kaggle.ipynb` | Kaggle, T4 GPU | about 5.6 h | The final experiments on all five splits and the statistics (kept with the outputs of the thesis run) |
 
